@@ -1,8 +1,9 @@
-import adapter from '@sveltejs/adapter-auto';
+import adapter from '@sveltejs/adapter-static';
 import { sveltekit } from '@sveltejs/kit/vite';
 import { defineConfig } from 'vite';
 
-export default defineConfig({
+// SvelteKit 3 reads its config from the sveltekit() plugin here (svelte.config.js is no longer supported).
+export default defineConfig(({ command, isPreview }) => ({
 	plugins: [
 		sveltekit({
 			compilerOptions: {
@@ -11,10 +12,15 @@ export default defineConfig({
 					filename.split(/[/\\]/).includes('node_modules') ? undefined : true
 			},
 
-			// adapter-auto only supports some environments, see https://svelte.dev/docs/kit/adapter-auto for a list.
-			// If your environment is not supported, or you settled on a specific environment, switch out the adapter.
-			// See https://svelte.dev/docs/kit/adapters for more information about adapters.
-			adapter: adapter()
+			// Static output for GitHub Pages. 404.html serves as the SPA fallback for unknown routes.
+			adapter: adapter({
+				fallback: '404.html'
+			}),
+
+			paths: {
+				// '' in dev; in builds, BASE_PATH is set by CI to '/<repo-name>'.
+				base: command === 'serve' && !isPreview ? '' : (process.env.BASE_PATH ?? '')
+			}
 		})
 	]
-});
+}));

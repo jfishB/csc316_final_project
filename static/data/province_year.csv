@@ -1,0 +1,989 @@
+region,region_type,year,temp_celsius,temp_anomaly,cases,rate_per_100k
+Alberta,Province,1950,-0.75,-1.89,,
+Alberta,Province,1951,-0.9,-2.04,,
+Alberta,Province,1952,2.14,1.0,,
+Alberta,Province,1953,1.96,0.82,,
+Alberta,Province,1954,0.75,-0.39,,
+Alberta,Province,1955,-0.64,-1.78,,
+Alberta,Province,1956,0.47,-0.67,,
+Alberta,Province,1957,0.71,-0.43,,
+Alberta,Province,1958,1.99,0.85,,
+Alberta,Province,1959,0.6,-0.54,,
+Alberta,Province,1960,1.26,0.12,,
+Alberta,Province,1961,1.35,0.21,,
+Alberta,Province,1962,1.19,0.05,,
+Alberta,Province,1963,2.03,0.89,,
+Alberta,Province,1964,1.11,-0.03,,
+Alberta,Province,1965,0.53,-0.61,,
+Alberta,Province,1966,0.12,-1.02,,
+Alberta,Province,1967,0.61,-0.53,,
+Alberta,Province,1968,0.73,-0.41,,
+Alberta,Province,1969,0.34,-0.8,,
+Alberta,Province,1970,0.47,-0.67,,
+Alberta,Province,1971,0.61,-0.53,,
+Alberta,Province,1972,-0.55,-1.69,,
+Alberta,Province,1973,1.12,-0.02,,
+Alberta,Province,1974,0.85,-0.29,,
+Alberta,Province,1975,0.34,-0.8,,
+Alberta,Province,1976,2.26,1.12,,
+Alberta,Province,1977,1.64,0.5,,
+Alberta,Province,1978,0.79,-0.35,,
+Alberta,Province,1979,0.72,-0.42,,
+Alberta,Province,1980,1.58,0.44,,
+Alberta,Province,1981,3.36,2.22,,
+Alberta,Province,1982,-0.59,-1.73,,
+Alberta,Province,1983,1.19,0.05,,
+Alberta,Province,1984,1.23,0.09,,
+Alberta,Province,1985,0.83,-0.31,,
+Alberta,Province,1986,2.16,1.02,,
+Alberta,Province,1987,3.63,2.49,,
+Alberta,Province,1988,2.27,1.13,,
+Alberta,Province,1989,1.11,-0.03,,
+Alberta,Province,1990,1.19,0.05,,
+Alberta,Province,1991,2.17,1.03,,
+Alberta,Province,1992,2.01,0.87,8705.0,330.7
+Alberta,Province,1993,2.0,0.86,8985.0,336.9
+Alberta,Province,1994,1.49,0.35,9250.0,342.5
+Alberta,Province,1995,1.02,-0.12,9360.0,342.3
+Alberta,Province,1996,-0.78,-1.92,9885.0,356.2
+Alberta,Province,1997,1.99,0.85,10135.0,358.1
+Alberta,Province,1998,2.82,1.68,10480.0,361.5
+Alberta,Province,1999,2.55,1.41,11255.0,381.2
+Alberta,Province,2000,1.08,-0.06,11625.0,387.0
+Alberta,Province,2001,2.57,1.43,12225.0,399.7
+Alberta,Province,2002,1.05,-0.09,12710.0,406.2
+Alberta,Province,2003,1.66,0.52,13010.0,408.7
+Alberta,Province,2004,1.52,0.38,13190.0,407.2
+Alberta,Province,2005,2.54,1.4,13230.0,398.3
+Alberta,Province,2006,2.78,1.64,13875.0,405.5
+Alberta,Province,2007,1.75,0.61,14255.0,405.6
+Alberta,Province,2008,1.19,0.05,14660.0,407.7
+Alberta,Province,2009,0.81,-0.33,15075.0,409.8
+Alberta,Province,2010,2.03,0.89,15285.0,409.6
+Alberta,Province,2011,1.69,0.55,16180.0,427.2
+Alberta,Province,2012,1.87,0.73,16305.0,421.1
+Alberta,Province,2013,1.55,0.41,16625.0,417.9
+Alberta,Province,2014,1.18,0.04,17925.0,439.2
+Alberta,Province,2015,3.03,1.89,18280.0,440.5
+Alberta,Province,2016,3.01,1.87,18690.0,445.5
+Alberta,Province,2017,2.1,0.96,19005.0,448.5
+Alberta,Province,2018,1.09,-0.05,19830.0,462.0
+Alberta,Province,2019,0.91,-0.23,20590.0,472.7
+Alberta,Province,2020,1.23,0.09,19220.0,436.1
+Alberta,Province,2021,1.8,0.66,21295.0,480.5
+Alberta,Province,2022,1.5,0.36,21235.0,470.6
+Alberta,Province,2023,3.66,2.52,21665.0,462.1
+Alberta,Province,2024,2.31,1.17,,
+Alberta,Province,2025,2.41,1.27,,
+British Columbia,Province,1950,-1.86,-2.11,,
+British Columbia,Province,1951,-1.19,-1.44,,
+British Columbia,Province,1952,0.11,-0.14,,
+British Columbia,Province,1953,0.73,0.48,,
+British Columbia,Province,1954,-0.48,-0.73,,
+British Columbia,Province,1955,-1.89,-2.14,,
+British Columbia,Province,1956,-0.68,-0.93,,
+British Columbia,Province,1957,-0.01,-0.26,,
+British Columbia,Province,1958,1.38,1.13,,
+British Columbia,Province,1959,-0.29,-0.54,,
+British Columbia,Province,1960,-0.05,-0.3,,
+British Columbia,Province,1961,0.09,-0.16,,
+British Columbia,Province,1962,-0.06,-0.31,,
+British Columbia,Province,1963,0.53,0.28,,
+British Columbia,Province,1964,-1.13,-1.38,,
+British Columbia,Province,1965,-0.18,-0.43,,
+British Columbia,Province,1966,-0.76,-1.01,,
+British Columbia,Province,1967,0.35,0.1,,
+British Columbia,Province,1968,-0.29,-0.54,,
+British Columbia,Province,1969,-0.05,-0.3,,
+British Columbia,Province,1970,-0.03,-0.28,,
+British Columbia,Province,1971,-0.38,-0.63,,
+British Columbia,Province,1972,-1.07,-1.32,,
+British Columbia,Province,1973,-0.35,-0.6,,
+British Columbia,Province,1974,0.25,-0.0,,
+British Columbia,Province,1975,-0.52,-0.77,,
+British Columbia,Province,1976,0.63,0.38,,
+British Columbia,Province,1977,0.53,0.28,,
+British Columbia,Province,1978,0.38,0.13,,
+British Columbia,Province,1979,0.32,0.07,,
+British Columbia,Province,1980,0.58,0.33,,
+British Columbia,Province,1981,1.63,1.38,,
+British Columbia,Province,1982,-0.5,-0.75,,
+British Columbia,Province,1983,0.47,0.22,,
+British Columbia,Province,1984,0.23,-0.02,,
+British Columbia,Province,1985,0.04,-0.21,,
+British Columbia,Province,1986,1.32,1.07,,
+British Columbia,Province,1987,2.22,1.97,,
+British Columbia,Province,1988,1.23,0.98,,
+British Columbia,Province,1989,1.24,0.99,,
+British Columbia,Province,1990,0.85,0.6,,
+British Columbia,Province,1991,1.36,1.11,,
+British Columbia,Province,1992,1.46,1.21,15360.0,442.8
+British Columbia,Province,1993,1.46,1.21,16140.0,452.4
+British Columbia,Province,1994,1.3,1.05,15595.0,424.2
+British Columbia,Province,1995,0.95,0.7,15765.0,417.4
+British Columbia,Province,1996,-1.06,-1.31,16400.0,423.3
+British Columbia,Province,1997,1.36,1.11,16845.0,426.6
+British Columbia,Province,1998,1.82,1.57,16990.0,426.6
+British Columbia,Province,1999,1.16,0.91,18050.0,450.0
+British Columbia,Province,2000,0.58,0.33,18025.0,446.2
+British Columbia,Province,2001,1.02,0.77,18535.0,454.6
+British Columbia,Province,2002,1.03,0.78,18675.0,455.4
+British Columbia,Province,2003,1.37,1.12,18585.0,450.6
+British Columbia,Province,2004,2.28,2.03,18820.0,452.9
+British Columbia,Province,2005,2.08,1.83,19515.0,465.1
+British Columbia,Province,2006,1.61,1.36,20100.0,473.9
+British Columbia,Province,2007,1.28,1.03,21390.0,498.5
+British Columbia,Province,2008,0.81,0.56,21470.0,493.6
+British Columbia,Province,2009,0.86,0.61,22295.0,505.5
+British Columbia,Province,2010,1.94,1.69,22475.0,503.3
+British Columbia,Province,2011,0.91,0.66,23250.0,516.2
+British Columbia,Province,2012,1.18,0.93,23885.0,522.5
+British Columbia,Province,2013,2.26,2.01,24315.0,524.6
+British Columbia,Province,2014,1.92,1.67,24435.0,518.5
+British Columbia,Province,2015,2.93,2.68,25170.0,528.2
+British Columbia,Province,2016,2.7,2.45,25635.0,527.3
+British Columbia,Province,2017,1.53,1.28,25625.0,519.3
+British Columbia,Province,2018,1.88,1.63,27275.0,543.2
+British Columbia,Province,2019,1.75,1.5,28420.0,556.1
+British Columbia,Province,2020,1.55,1.3,26790.0,517.6
+British Columbia,Province,2021,1.46,1.21,29415.0,562.8
+British Columbia,Province,2022,1.68,1.43,30025.0,560.3
+British Columbia,Province,2023,3.25,3.0,30090.0,545.6
+British Columbia,Province,2024,2.23,1.98,,
+British Columbia,Province,2025,2.31,2.06,,
+Manitoba,Province,1950,-4.34,-2.3,,
+Manitoba,Province,1951,-3.07,-1.03,,
+Manitoba,Province,1952,-0.98,1.06,,
+Manitoba,Province,1953,-1.49,0.55,,
+Manitoba,Province,1954,-1.66,0.38,,
+Manitoba,Province,1955,-2.05,-0.01,,
+Manitoba,Province,1956,-2.96,-0.92,,
+Manitoba,Province,1957,-2.54,-0.5,,
+Manitoba,Province,1958,-2.05,-0.01,,
+Manitoba,Province,1959,-2.81,-0.77,,
+Manitoba,Province,1960,-1.99,0.05,,
+Manitoba,Province,1961,-1.62,0.42,,
+Manitoba,Province,1962,-2.36,-0.32,,
+Manitoba,Province,1963,-1.65,0.39,,
+Manitoba,Province,1964,-2.25,-0.21,,
+Manitoba,Province,1965,-2.86,-0.82,,
+Manitoba,Province,1966,-2.9,-0.86,,
+Manitoba,Province,1967,-3.2,-1.16,,
+Manitoba,Province,1968,-2.2,-0.16,,
+Manitoba,Province,1969,-2.04,-0.0,,
+Manitoba,Province,1970,-2.68,-0.64,,
+Manitoba,Province,1971,-1.75,0.29,,
+Manitoba,Province,1972,-4.12,-2.08,,
+Manitoba,Province,1973,-0.9,1.14,,
+Manitoba,Province,1974,-2.83,-0.79,,
+Manitoba,Province,1975,-1.94,0.1,,
+Manitoba,Province,1976,-1.84,0.2,,
+Manitoba,Province,1977,-0.59,1.45,,
+Manitoba,Province,1978,-2.83,-0.79,,
+Manitoba,Province,1979,-3.2,-1.16,,
+Manitoba,Province,1980,-1.9,0.14,,
+Manitoba,Province,1981,0.08,2.12,,
+Manitoba,Province,1982,-3.14,-1.1,,
+Manitoba,Province,1983,-1.37,0.67,,
+Manitoba,Province,1984,-1.22,0.82,,
+Manitoba,Province,1985,-2.47,-0.43,,
+Manitoba,Province,1986,-1.59,0.45,,
+Manitoba,Province,1987,0.75,2.79,,
+Manitoba,Province,1988,-1.57,0.47,,
+Manitoba,Province,1989,-2.82,-0.78,,
+Manitoba,Province,1990,-2.13,-0.09,,
+Manitoba,Province,1991,-1.5,0.54,,
+Manitoba,Province,1992,-2.09,-0.05,5375.0,483.1
+Manitoba,Province,1993,-1.93,0.11,5455.0,488.1
+Manitoba,Province,1994,-1.54,0.5,5390.0,479.9
+Manitoba,Province,1995,-2.0,0.04,5305.0,469.8
+Manitoba,Province,1996,-2.91,-0.87,5150.0,454.1
+Manitoba,Province,1997,-1.63,0.41,5295.0,466.1
+Manitoba,Province,1998,0.37,2.41,5370.0,472.1
+Manitoba,Province,1999,0.26,2.3,5460.0,477.9
+Manitoba,Province,2000,-1.46,0.58,5645.0,492.0
+Manitoba,Province,2001,0.23,2.27,5600.0,486.3
+Manitoba,Province,2002,-2.13,-0.09,5680.0,491.1
+Manitoba,Province,2003,-0.9,1.14,5485.0,471.4
+Manitoba,Province,2004,-2.96,-0.92,5805.0,494.8
+Manitoba,Province,2005,-0.53,1.51,5680.0,482.1
+Manitoba,Province,2006,0.7,2.74,5735.0,484.6
+Manitoba,Province,2007,-1.38,0.66,5960.0,501.1
+Manitoba,Province,2008,-2.23,-0.19,6055.0,505.5
+Manitoba,Province,2009,-1.81,0.23,6245.0,516.7
+Manitoba,Province,2010,0.93,2.97,6210.0,508.7
+Manitoba,Province,2011,-0.53,1.51,6370.0,516.5
+Manitoba,Province,2012,-0.21,1.83,6225.0,498.4
+Manitoba,Province,2013,-2.23,-0.19,6345.0,502.2
+Manitoba,Province,2014,-2.37,-0.33,6440.0,504.1
+Manitoba,Province,2015,-0.41,1.63,6465.0,499.8
+Manitoba,Province,2016,0.03,2.07,6535.0,497.3
+Manitoba,Province,2017,-0.75,1.29,6760.0,506.5
+Manitoba,Province,2018,-1.9,0.14,7025.0,519.3
+Manitoba,Province,2019,-1.73,0.31,7225.0,527.4
+Manitoba,Province,2020,-1.27,0.77,7085.0,513.4
+Manitoba,Province,2021,-0.08,1.96,7405.0,532.0
+Manitoba,Province,2022,-1.78,0.26,7540.0,533.4
+Manitoba,Province,2023,0.73,2.77,7520.0,517.5
+Manitoba,Province,2024,1.09,3.13,,
+Manitoba,Province,2025,-0.49,1.55,,
+New Brunswick,Province,1950,4.48,0.2,,
+New Brunswick,Province,1951,4.99,0.71,,
+New Brunswick,Province,1952,5.05,0.77,,
+New Brunswick,Province,1953,5.78,1.5,,
+New Brunswick,Province,1954,4.57,0.29,,
+New Brunswick,Province,1955,4.46,0.18,,
+New Brunswick,Province,1956,3.95,-0.33,,
+New Brunswick,Province,1957,4.6,0.32,,
+New Brunswick,Province,1958,4.38,0.1,,
+New Brunswick,Province,1959,4.48,0.2,,
+New Brunswick,Province,1960,4.97,0.69,,
+New Brunswick,Province,1961,4.28,0.0,,
+New Brunswick,Province,1962,3.56,-0.72,,
+New Brunswick,Province,1963,3.58,-0.7,,
+New Brunswick,Province,1964,3.88,-0.4,,
+New Brunswick,Province,1965,3.29,-0.99,,
+New Brunswick,Province,1966,5.02,0.74,,
+New Brunswick,Province,1967,3.9,-0.38,,
+New Brunswick,Province,1968,4.26,-0.02,,
+New Brunswick,Province,1969,5.11,0.83,,
+New Brunswick,Province,1970,4.23,-0.05,,
+New Brunswick,Province,1971,4.3,0.02,,
+New Brunswick,Province,1972,2.86,-1.42,,
+New Brunswick,Province,1973,5.05,0.77,,
+New Brunswick,Province,1974,3.74,-0.54,,
+New Brunswick,Province,1975,4.34,0.06,,
+New Brunswick,Province,1976,3.93,-0.35,,
+New Brunswick,Province,1977,4.45,0.17,,
+New Brunswick,Province,1978,3.83,-0.45,,
+New Brunswick,Province,1979,5.35,1.07,,
+New Brunswick,Province,1980,3.86,-0.42,,
+New Brunswick,Province,1981,5.24,0.96,,
+New Brunswick,Province,1982,4.11,-0.17,,
+New Brunswick,Province,1983,5.23,0.95,,
+New Brunswick,Province,1984,4.73,0.45,,
+New Brunswick,Province,1985,4.02,-0.26,,
+New Brunswick,Province,1986,3.81,-0.47,,
+New Brunswick,Province,1987,4.7,0.42,,
+New Brunswick,Province,1988,4.5,0.22,,
+New Brunswick,Province,1989,3.85,-0.43,,
+New Brunswick,Province,1990,5.27,0.99,,
+New Brunswick,Province,1991,4.86,0.58,,
+New Brunswick,Province,1992,3.83,-0.45,3170.0,423.7
+New Brunswick,Province,1993,3.93,-0.35,3340.0,446.0
+New Brunswick,Province,1994,4.35,0.07,3425.0,456.6
+New Brunswick,Province,1995,4.68,0.4,3195.0,425.5
+New Brunswick,Province,1996,4.58,0.3,3290.0,437.3
+New Brunswick,Province,1997,3.74,-0.54,3475.0,461.8
+New Brunswick,Province,1998,5.6,1.32,3600.0,479.7
+New Brunswick,Province,1999,6.22,1.94,3650.0,486.3
+New Brunswick,Province,2000,4.71,0.43,3505.0,467.0
+New Brunswick,Province,2001,5.69,1.41,3720.0,496.1
+New Brunswick,Province,2002,4.71,0.43,3690.0,492.4
+New Brunswick,Province,2003,4.44,0.16,3785.0,505.0
+New Brunswick,Province,2004,4.2,-0.08,3870.0,516.4
+New Brunswick,Province,2005,5.23,0.95,4205.0,562.1
+New Brunswick,Province,2006,6.25,1.97,4355.0,584.1
+New Brunswick,Province,2007,4.46,0.18,4460.0,598.3
+New Brunswick,Province,2008,4.83,0.55,4540.0,607.9
+New Brunswick,Province,2009,4.68,0.4,4540.0,605.4
+New Brunswick,Province,2010,6.71,2.43,4510.0,598.9
+New Brunswick,Province,2011,5.4,1.12,4575.0,605.5
+New Brunswick,Province,2012,6.06,1.78,4575.0,603.5
+New Brunswick,Province,2013,4.99,0.71,4790.0,631.7
+New Brunswick,Province,2014,4.8,0.52,4700.0,619.5
+New Brunswick,Province,2015,4.57,0.29,4810.0,633.5
+New Brunswick,Province,2016,5.53,1.25,4915.0,643.9
+New Brunswick,Province,2017,5.32,1.04,5045.0,658.0
+New Brunswick,Province,2018,4.95,0.67,5095.0,661.3
+New Brunswick,Province,2019,4.45,0.17,5185.0,667.0
+New Brunswick,Province,2020,5.92,1.64,5035.0,642.7
+New Brunswick,Province,2021,6.33,2.05,5450.0,689.2
+New Brunswick,Province,2022,5.93,1.65,5410.0,668.8
+New Brunswick,Province,2023,6.25,1.97,5525.0,664.8
+New Brunswick,Province,2024,6.65,2.37,,
+New Brunswick,Province,2025,5.47,1.19,,
+Newfoundland and Labrador,Province,1950,-2.24,-0.77,,
+Newfoundland and Labrador,Province,1951,-1.05,0.42,,
+Newfoundland and Labrador,Province,1952,-0.54,0.93,,
+Newfoundland and Labrador,Province,1953,-0.62,0.85,,
+Newfoundland and Labrador,Province,1954,-1.34,0.13,,
+Newfoundland and Labrador,Province,1955,-0.13,1.34,,
+Newfoundland and Labrador,Province,1956,-1.99,-0.52,,
+Newfoundland and Labrador,Province,1957,-1.63,-0.16,,
+Newfoundland and Labrador,Province,1958,-0.2,1.27,,
+Newfoundland and Labrador,Province,1959,-1.34,0.13,,
+Newfoundland and Labrador,Province,1960,-0.59,0.88,,
+Newfoundland and Labrador,Province,1961,-0.93,0.54,,
+Newfoundland and Labrador,Province,1962,-1.98,-0.51,,
+Newfoundland and Labrador,Province,1963,-1.82,-0.35,,
+Newfoundland and Labrador,Province,1964,-2.28,-0.81,,
+Newfoundland and Labrador,Province,1965,-2.32,-0.85,,
+Newfoundland and Labrador,Province,1966,-0.43,1.04,,
+Newfoundland and Labrador,Province,1967,-1.44,0.03,,
+Newfoundland and Labrador,Province,1968,-0.94,0.53,,
+Newfoundland and Labrador,Province,1969,-0.35,1.12,,
+Newfoundland and Labrador,Province,1970,-1.24,0.23,,
+Newfoundland and Labrador,Province,1971,-1.22,0.25,,
+Newfoundland and Labrador,Province,1972,-4.24,-2.77,,
+Newfoundland and Labrador,Province,1973,-0.54,0.93,,
+Newfoundland and Labrador,Province,1974,-2.7,-1.23,,
+Newfoundland and Labrador,Province,1975,-2.11,-0.64,,
+Newfoundland and Labrador,Province,1976,-2.26,-0.79,,
+Newfoundland and Labrador,Province,1977,-0.5,0.97,,
+Newfoundland and Labrador,Province,1978,-2.11,-0.64,,
+Newfoundland and Labrador,Province,1979,-0.14,1.33,,
+Newfoundland and Labrador,Province,1980,-1.12,0.35,,
+Newfoundland and Labrador,Province,1981,0.63,2.1,,
+Newfoundland and Labrador,Province,1982,-2.37,-0.9,,
+Newfoundland and Labrador,Province,1983,-1.05,0.42,,
+Newfoundland and Labrador,Province,1984,-1.57,-0.1,,
+Newfoundland and Labrador,Province,1985,-1.45,0.02,,
+Newfoundland and Labrador,Province,1986,-1.96,-0.49,,
+Newfoundland and Labrador,Province,1987,-0.39,1.08,,
+Newfoundland and Labrador,Province,1988,-1.3,0.17,,
+Newfoundland and Labrador,Province,1989,-1.65,-0.18,,
+Newfoundland and Labrador,Province,1990,-2.22,-0.75,,
+Newfoundland and Labrador,Province,1991,-2.49,-1.02,,
+Newfoundland and Labrador,Province,1992,-2.87,-1.4,1710.0,294.8
+Newfoundland and Labrador,Province,1993,-2.44,-0.97,1860.0,320.7
+Newfoundland and Labrador,Province,1994,-1.69,-0.22,1770.0,308.1
+Newfoundland and Labrador,Province,1995,-1.26,0.21,1975.0,348.1
+Newfoundland and Labrador,Province,1996,-0.4,1.07,1940.0,346.6
+Newfoundland and Labrador,Province,1997,-1.66,-0.19,1955.0,354.9
+Newfoundland and Labrador,Province,1998,-0.18,1.29,1965.0,364.0
+Newfoundland and Labrador,Province,1999,0.53,2.0,1995.0,374.1
+Newfoundland and Labrador,Province,2000,-0.32,1.15,2065.0,391.1
+Newfoundland and Labrador,Province,2001,0.21,1.68,2180.0,417.6
+Newfoundland and Labrador,Province,2002,-1.7,-0.23,2140.0,412.0
+Newfoundland and Labrador,Province,2003,-0.21,1.26,2140.0,412.8
+Newfoundland and Labrador,Province,2004,-0.28,1.19,2205.0,426.2
+Newfoundland and Labrador,Province,2005,0.22,1.69,2340.0,455.0
+Newfoundland and Labrador,Province,2006,1.18,2.65,2810.0,550.3
+Newfoundland and Labrador,Province,2007,-0.88,0.59,2935.0,576.6
+Newfoundland and Labrador,Province,2008,-0.4,1.07,3055.0,597.2
+Newfoundland and Labrador,Province,2009,-0.39,1.08,3125.0,604.8
+Newfoundland and Labrador,Province,2010,2.2,3.67,3170.0,607.3
+Newfoundland and Labrador,Province,2011,-0.24,1.23,3315.0,631.5
+Newfoundland and Labrador,Province,2012,0.75,2.22,3265.0,620.4
+Newfoundland and Labrador,Province,2013,-0.33,1.14,3415.0,648.1
+Newfoundland and Labrador,Province,2014,-0.77,0.7,3570.0,676.2
+Newfoundland and Labrador,Province,2015,-1.77,-0.3,3510.0,664.3
+Newfoundland and Labrador,Province,2016,-0.96,0.51,3675.0,693.9
+Newfoundland and Labrador,Province,2017,-0.34,1.13,3600.0,679.6
+Newfoundland and Labrador,Province,2018,-1.09,0.38,3680.0,696.4
+Newfoundland and Labrador,Province,2019,-0.75,0.72,3685.0,698.4
+Newfoundland and Labrador,Province,2020,0.02,1.49,3410.0,647.2
+Newfoundland and Labrador,Province,2021,1.75,3.22,3740.0,709.6
+Newfoundland and Labrador,Province,2022,0.25,1.72,3805.0,716.2
+Newfoundland and Labrador,Province,2023,0.99,2.46,4255.0,789.7
+Newfoundland and Labrador,Province,2024,2.0,3.47,,
+Newfoundland and Labrador,Province,2025,0.91,2.38,,
+Northwest Territories,Territory,1950,-9.09,-0.54,,
+Northwest Territories,Territory,1951,-9.28,-0.73,,
+Northwest Territories,Territory,1952,-7.76,0.79,,
+Northwest Territories,Territory,1953,-7.45,1.1,,
+Northwest Territories,Territory,1954,-8.14,0.41,,
+Northwest Territories,Territory,1955,-9.28,-0.73,,
+Northwest Territories,Territory,1956,-9.56,-1.01,,
+Northwest Territories,Territory,1957,-8.64,-0.09,,
+Northwest Territories,Territory,1958,-8.1,0.45,,
+Northwest Territories,Territory,1959,-9.6,-1.05,,
+Northwest Territories,Territory,1960,-8.64,-0.09,,
+Northwest Territories,Territory,1961,-9.9,-1.35,,
+Northwest Territories,Territory,1962,-8.31,0.24,,
+Northwest Territories,Territory,1963,-8.18,0.37,,
+Northwest Territories,Territory,1964,-9.31,-0.76,,
+Northwest Territories,Territory,1965,-9.0,-0.45,,
+Northwest Territories,Territory,1966,-9.57,-1.02,,
+Northwest Territories,Territory,1967,-9.14,-0.59,,
+Northwest Territories,Territory,1968,-8.56,-0.01,,
+Northwest Territories,Territory,1969,-7.86,0.69,,
+Northwest Territories,Territory,1970,-8.61,-0.06,,
+Northwest Territories,Territory,1971,-8.64,-0.09,,
+Northwest Territories,Territory,1972,-10.11,-1.56,,
+Northwest Territories,Territory,1973,-7.3,1.25,,
+Northwest Territories,Territory,1974,-9.99,-1.44,,
+Northwest Territories,Territory,1975,-8.82,-0.27,,
+Northwest Territories,Territory,1976,-7.8,0.75,,
+Northwest Territories,Territory,1977,-7.73,0.82,,
+Northwest Territories,Territory,1978,-8.53,0.02,,
+Northwest Territories,Territory,1979,-8.51,0.04,,
+Northwest Territories,Territory,1980,-7.88,0.67,,
+Northwest Territories,Territory,1981,-5.9,2.65,,
+Northwest Territories,Territory,1982,-9.99,-1.44,,
+Northwest Territories,Territory,1983,-8.72,-0.17,,
+Northwest Territories,Territory,1984,-8.45,0.1,,
+Northwest Territories,Territory,1985,-8.75,-0.2,,
+Northwest Territories,Territory,1986,-8.7,-0.15,,
+Northwest Territories,Territory,1987,-6.86,1.69,,
+Northwest Territories,Territory,1988,-7.93,0.62,,
+Northwest Territories,Territory,1989,-8.17,0.38,,
+Northwest Territories,Territory,1990,-9.27,-0.72,,
+Northwest Territories,Territory,1991,-8.41,0.14,,
+Northwest Territories,Territory,1992,-8.35,0.2,55.0,139.5
+Northwest Territories,Territory,1993,-6.92,1.63,70.0,175.8
+Northwest Territories,Territory,1994,-7.71,0.84,75.0,184.8
+Northwest Territories,Territory,1995,-7.64,0.91,60.0,144.8
+Northwest Territories,Territory,1996,-8.49,0.06,80.0,191.7
+Northwest Territories,Territory,1997,-7.57,0.98,90.0,216.2
+Northwest Territories,Territory,1998,-5.42,3.13,90.0,220.6
+Northwest Territories,Territory,1999,-7.13,1.42,85.0,209.2
+Northwest Territories,Territory,2000,-7.81,0.74,90.0,222.3
+Northwest Territories,Territory,2001,-6.8,1.75,90.0,220.3
+Northwest Territories,Territory,2002,-7.7,0.85,110.0,263.8
+Northwest Territories,Territory,2003,-7.32,1.23,120.0,281.7
+Northwest Territories,Territory,2004,-9.57,-1.02,110.0,254.0
+Northwest Territories,Territory,2005,-6.91,1.64,120.0,276.5
+Northwest Territories,Territory,2006,-5.62,2.93,100.0,231.6
+Northwest Territories,Territory,2007,-7.76,0.79,135.0,311.1
+Northwest Territories,Territory,2008,-8.05,0.5,105.0,242.0
+Northwest Territories,Territory,2009,-7.8,0.75,130.0,301.1
+Northwest Territories,Territory,2010,-5.35,3.2,130.0,300.3
+Northwest Territories,Territory,2011,-6.89,1.66,135.0,310.4
+Northwest Territories,Territory,2012,-6.58,1.97,145.0,332.4
+Northwest Territories,Territory,2013,-7.62,0.93,130.0,297.0
+Northwest Territories,Territory,2014,-7.4,1.15,165.0,376.3
+Northwest Territories,Territory,2015,-6.47,2.08,145.0,327.7
+Northwest Territories,Territory,2016,-5.87,2.68,175.0,392.2
+Northwest Territories,Territory,2017,-6.04,2.51,185.0,414.3
+Northwest Territories,Territory,2018,-7.21,1.34,175.0,392.9
+Northwest Territories,Territory,2019,-6.83,1.72,195.0,438.8
+Northwest Territories,Territory,2020,-7.8,0.75,150.0,337.0
+Northwest Territories,Territory,2021,-7.48,1.07,170.0,381.3
+Northwest Territories,Territory,2022,-7.23,1.32,190.0,425.7
+Northwest Territories,Territory,2023,-4.41,4.14,170.0,381.0
+Northwest Territories,Territory,2024,-5.72,2.83,,
+Northwest Territories,Territory,2025,-5.95,2.6,,
+Nova Scotia,Province,1950,6.18,0.18,,
+Nova Scotia,Province,1951,7.33,1.33,,
+Nova Scotia,Province,1952,6.77,0.77,,
+Nova Scotia,Province,1953,7.28,1.28,,
+Nova Scotia,Province,1954,6.63,0.63,,
+Nova Scotia,Province,1955,5.96,-0.04,,
+Nova Scotia,Province,1956,5.67,-0.33,,
+Nova Scotia,Province,1957,6.14,0.14,,
+Nova Scotia,Province,1958,6.16,0.16,,
+Nova Scotia,Province,1959,5.92,-0.08,,
+Nova Scotia,Province,1960,6.46,0.46,,
+Nova Scotia,Province,1961,5.93,-0.07,,
+Nova Scotia,Province,1962,5.36,-0.64,,
+Nova Scotia,Province,1963,5.5,-0.5,,
+Nova Scotia,Province,1964,5.29,-0.71,,
+Nova Scotia,Province,1965,4.99,-1.01,,
+Nova Scotia,Province,1966,6.29,0.29,,
+Nova Scotia,Province,1967,5.56,-0.44,,
+Nova Scotia,Province,1968,5.75,-0.25,,
+Nova Scotia,Province,1969,6.73,0.73,,
+Nova Scotia,Province,1970,5.71,-0.29,,
+Nova Scotia,Province,1971,5.99,-0.01,,
+Nova Scotia,Province,1972,5.11,-0.89,,
+Nova Scotia,Province,1973,6.56,0.56,,
+Nova Scotia,Province,1974,5.62,-0.38,,
+Nova Scotia,Province,1975,6.06,0.06,,
+Nova Scotia,Province,1976,6.38,0.38,,
+Nova Scotia,Province,1977,6.27,0.27,,
+Nova Scotia,Province,1978,5.66,-0.34,,
+Nova Scotia,Province,1979,6.8,0.8,,
+Nova Scotia,Province,1980,5.5,-0.5,,
+Nova Scotia,Province,1981,6.82,0.82,,
+Nova Scotia,Province,1982,5.96,-0.04,,
+Nova Scotia,Province,1983,7.14,1.14,,
+Nova Scotia,Province,1984,6.89,0.89,,
+Nova Scotia,Province,1985,5.47,-0.53,,
+Nova Scotia,Province,1986,5.67,-0.33,,
+Nova Scotia,Province,1987,5.95,-0.05,,
+Nova Scotia,Province,1988,6.18,0.18,,
+Nova Scotia,Province,1989,5.85,-0.15,,
+Nova Scotia,Province,1990,7.14,1.14,,
+Nova Scotia,Province,1991,6.69,0.69,,
+Nova Scotia,Province,1992,5.46,-0.54,4110.0,447.0
+Nova Scotia,Province,1993,5.72,-0.28,4420.0,478.4
+Nova Scotia,Province,1994,6.37,0.37,4365.0,470.9
+Nova Scotia,Province,1995,6.47,0.47,4275.0,460.6
+Nova Scotia,Province,1996,6.33,0.33,4260.0,457.4
+Nova Scotia,Province,1997,5.66,-0.34,4390.0,470.8
+Nova Scotia,Province,1998,7.14,1.14,4820.0,517.3
+Nova Scotia,Province,1999,7.95,1.95,4955.0,530.6
+Nova Scotia,Province,2000,6.76,0.76,4940.0,529.0
+Nova Scotia,Province,2001,6.93,0.93,5060.0,542.6
+Nova Scotia,Province,2002,6.46,0.46,5055.0,540.5
+Nova Scotia,Province,2003,6.34,0.34,5035.0,537.0
+Nova Scotia,Province,2004,5.86,-0.14,5280.0,561.9
+Nova Scotia,Province,2005,6.77,0.77,5405.0,576.3
+Nova Scotia,Province,2006,7.83,1.83,5835.0,622.1
+Nova Scotia,Province,2007,6.23,0.23,5770.0,617.0
+Nova Scotia,Province,2008,7.03,1.03,5580.0,596.2
+Nova Scotia,Province,2009,6.61,0.61,5560.0,592.6
+Nova Scotia,Province,2010,8.05,2.05,5890.0,625.2
+Nova Scotia,Province,2011,7.4,1.4,5785.0,612.8
+Nova Scotia,Province,2012,8.05,2.05,6095.0,646.2
+Nova Scotia,Province,2013,6.89,0.89,6155.0,654.9
+Nova Scotia,Province,2014,6.92,0.92,6110.0,651.5
+Nova Scotia,Province,2015,6.39,0.39,6320.0,674.2
+Nova Scotia,Province,2016,7.37,1.37,6420.0,680.8
+Nova Scotia,Province,2017,7.34,1.34,6610.0,694.2
+Nova Scotia,Province,2018,7.06,1.06,6480.0,673.5
+Nova Scotia,Province,2019,6.35,0.35,6360.0,651.8
+Nova Scotia,Province,2020,7.69,1.69,,
+Nova Scotia,Province,2021,8.04,2.04,,
+Nova Scotia,Province,2022,8.02,2.02,,
+Nova Scotia,Province,2023,7.94,1.94,,
+Nova Scotia,Province,2024,8.08,2.08,,
+Nova Scotia,Province,2025,7.46,1.46,,
+Nunavut,Territory,1950,-14.75,-0.64,,
+Nunavut,Territory,1951,-14.44,-0.33,,
+Nunavut,Territory,1952,-13.37,0.74,,
+Nunavut,Territory,1953,-13.71,0.4,,
+Nunavut,Territory,1954,-13.82,0.29,,
+Nunavut,Territory,1955,-13.47,0.64,,
+Nunavut,Territory,1956,-15.11,-1.0,,
+Nunavut,Territory,1957,-14.27,-0.16,,
+Nunavut,Territory,1958,-13.56,0.55,,
+Nunavut,Territory,1959,-14.07,0.04,,
+Nunavut,Territory,1960,-13.1,1.01,,
+Nunavut,Territory,1961,-14.86,-0.75,,
+Nunavut,Territory,1962,-13.81,0.3,,
+Nunavut,Territory,1963,-13.67,0.44,,
+Nunavut,Territory,1964,-14.93,-0.82,,
+Nunavut,Territory,1965,-14.12,-0.01,,
+Nunavut,Territory,1966,-13.84,0.27,,
+Nunavut,Territory,1967,-14.67,-0.56,,
+Nunavut,Territory,1968,-13.7,0.41,,
+Nunavut,Territory,1969,-12.84,1.27,,
+Nunavut,Territory,1970,-14.04,0.07,,
+Nunavut,Territory,1971,-13.56,0.55,,
+Nunavut,Territory,1972,-16.69,-2.58,,
+Nunavut,Territory,1973,-12.99,1.12,,
+Nunavut,Territory,1974,-15.0,-0.89,,
+Nunavut,Territory,1975,-13.89,0.22,,
+Nunavut,Territory,1976,-14.68,-0.57,,
+Nunavut,Territory,1977,-12.81,1.3,,
+Nunavut,Territory,1978,-15.23,-1.12,,
+Nunavut,Territory,1979,-14.59,-0.48,,
+Nunavut,Territory,1980,-13.12,0.99,,
+Nunavut,Territory,1981,-11.81,2.3,,
+Nunavut,Territory,1982,-14.89,-0.78,,
+Nunavut,Territory,1983,-14.47,-0.36,,
+Nunavut,Territory,1984,-14.16,-0.05,,
+Nunavut,Territory,1985,-13.3,0.81,,
+Nunavut,Territory,1986,-15.17,-1.06,,
+Nunavut,Territory,1987,-13.94,0.17,,
+Nunavut,Territory,1988,-13.21,0.9,,
+Nunavut,Territory,1989,-14.46,-0.35,,
+Nunavut,Territory,1990,-14.82,-0.71,,
+Nunavut,Territory,1991,-13.94,0.17,,
+Nunavut,Territory,1992,-14.64,-0.53,35.0,153.0
+Nunavut,Territory,1993,-14.04,0.07,40.0,169.8
+Nunavut,Territory,1994,-13.08,1.03,35.0,143.4
+Nunavut,Territory,1995,-13.02,1.09,35.0,140.1
+Nunavut,Territory,1996,-12.79,1.32,45.0,175.3
+Nunavut,Territory,1997,-13.33,0.78,35.0,135.2
+Nunavut,Territory,1998,-11.54,2.57,50.0,189.6
+Nunavut,Territory,1999,-13.01,1.1,45.0,167.8
+Nunavut,Territory,2000,-13.02,1.09,50.0,181.8
+Nunavut,Territory,2001,-12.41,1.7,55.0,195.5
+Nunavut,Territory,2002,-13.05,1.06,55.0,190.9
+Nunavut,Territory,2003,-12.31,1.8,60.0,204.8
+Nunavut,Territory,2004,-14.89,-0.78,50.0,167.6
+Nunavut,Territory,2005,-12.73,1.38,75.0,247.3
+Nunavut,Territory,2006,-10.89,3.22,65.0,210.9
+Nunavut,Territory,2007,-13.12,0.99,55.0,175.2
+Nunavut,Territory,2008,-13.15,0.96,50.0,156.7
+Nunavut,Territory,2009,-12.47,1.64,55.0,168.7
+Nunavut,Territory,2010,-9.67,4.44,65.0,194.8
+Nunavut,Territory,2011,-12.33,1.78,60.0,175.5
+Nunavut,Territory,2012,-12.07,2.04,50.0,144.3
+Nunavut,Territory,2013,-13.28,0.83,60.0,169.8
+Nunavut,Territory,2014,-13.06,1.05,65.0,180.7
+Nunavut,Territory,2015,-13.57,0.54,70.0,191.8
+Nunavut,Territory,2016,-11.61,2.5,65.0,175.8
+Nunavut,Territory,2017,-12.28,1.83,85.0,225.7
+Nunavut,Territory,2018,-13.59,0.52,75.0,195.7
+Nunavut,Territory,2019,-11.64,2.47,85.0,218.9
+Nunavut,Territory,2020,-12.33,1.78,90.0,228.0
+Nunavut,Territory,2021,-11.26,2.85,85.0,212.0
+Nunavut,Territory,2022,-12.29,1.82,100.0,246.3
+Nunavut,Territory,2023,-10.84,3.27,95.0,232.2
+Nunavut,Territory,2024,-10.32,3.79,,
+Nunavut,Territory,2025,-10.57,3.54,,
+Ontario,Province,1950,-0.93,-1.56,,
+Ontario,Province,1951,0.46,-0.17,,
+Ontario,Province,1952,1.65,1.02,,
+Ontario,Province,1953,1.62,0.99,,
+Ontario,Province,1954,0.81,0.18,,
+Ontario,Province,1955,1.61,0.98,,
+Ontario,Province,1956,-0.06,-0.69,,
+Ontario,Province,1957,0.58,-0.05,,
+Ontario,Province,1958,0.34,-0.29,,
+Ontario,Province,1959,0.16,-0.47,,
+Ontario,Province,1960,0.76,0.13,,
+Ontario,Province,1961,1.2,0.57,,
+Ontario,Province,1962,0.47,-0.16,,
+Ontario,Province,1963,0.55,-0.08,,
+Ontario,Province,1964,0.75,0.12,,
+Ontario,Province,1965,-0.07,-0.7,,
+Ontario,Province,1966,0.27,-0.36,,
+Ontario,Province,1967,-0.19,-0.82,,
+Ontario,Province,1968,0.75,0.12,,
+Ontario,Province,1969,0.81,0.18,,
+Ontario,Province,1970,0.35,-0.28,,
+Ontario,Province,1971,0.86,0.23,,
+Ontario,Province,1972,-1.08,-1.71,,
+Ontario,Province,1973,1.7,1.07,,
+Ontario,Province,1974,-0.24,-0.87,,
+Ontario,Province,1975,1.1,0.47,,
+Ontario,Province,1976,-0.11,-0.74,,
+Ontario,Province,1977,1.54,0.91,,
+Ontario,Province,1978,-0.33,-0.96,,
+Ontario,Province,1979,0.19,-0.44,,
+Ontario,Province,1980,0.12,-0.51,,
+Ontario,Province,1981,1.88,1.25,,
+Ontario,Province,1982,0.1,-0.53,,
+Ontario,Province,1983,1.31,0.68,,
+Ontario,Province,1984,1.26,0.63,,
+Ontario,Province,1985,0.08,-0.55,,
+Ontario,Province,1986,0.9,0.27,,
+Ontario,Province,1987,2.83,2.2,,
+Ontario,Province,1988,0.84,0.21,,
+Ontario,Province,1989,-0.24,-0.87,,
+Ontario,Province,1990,1.22,0.59,,
+Ontario,Province,1991,1.55,0.92,,
+Ontario,Province,1992,0.07,-0.56,42680.0,403.7
+Ontario,Province,1993,0.42,-0.21,43415.0,406.1
+Ontario,Province,1994,0.84,0.21,44060.0,407.2
+Ontario,Province,1995,0.7,0.07,43845.0,400.4
+Ontario,Province,1996,0.13,-0.5,44370.0,400.3
+Ontario,Province,1997,0.79,0.16,46740.0,416.3
+Ontario,Province,1998,3.09,2.46,47665.0,419.4
+Ontario,Province,1999,2.68,2.05,49175.0,427.4
+Ontario,Province,2000,1.19,0.56,50605.0,433.1
+Ontario,Province,2001,2.96,2.33,51995.0,437.0
+Ontario,Province,2002,0.99,0.36,53140.0,439.4
+Ontario,Province,2003,1.18,0.55,53655.0,438.2
+Ontario,Province,2004,0.38,-0.25,56435.0,455.5
+Ontario,Province,2005,2.33,1.7,58770.0,469.1
+Ontario,Province,2006,3.13,2.5,60265.0,476.0
+Ontario,Province,2007,1.6,0.97,62520.0,489.8
+Ontario,Province,2008,0.9,0.27,62185.0,482.7
+Ontario,Province,2009,1.05,0.42,64075.0,492.9
+Ontario,Province,2010,3.54,2.91,73000.0,555.7
+Ontario,Province,2011,2.28,1.65,74645.0,562.8
+Ontario,Province,2012,3.05,2.42,74075.0,553.1
+Ontario,Province,2013,0.63,0.0,74660.0,552.5
+Ontario,Province,2014,0.19,-0.44,75465.0,554.2
+Ontario,Province,2015,1.84,1.21,76955.0,561.3
+Ontario,Province,2016,2.5,1.87,79115.0,570.1
+Ontario,Province,2017,1.77,1.14,82075.0,583.0
+Ontario,Province,2018,0.94,0.31,82600.0,576.5
+Ontario,Province,2019,0.77,0.14,82755.0,567.8
+Ontario,Province,2020,2.02,1.39,76145.0,515.8
+Ontario,Province,2021,3.04,2.41,86155.0,580.5
+Ontario,Province,2022,1.33,0.7,89240.0,588.8
+Ontario,Province,2023,3.02,2.39,89115.0,570.1
+Ontario,Province,2024,3.98,3.35,,
+Ontario,Province,2025,1.94,1.31,,
+Prince Edward Island,Province,1950,4.72,-0.42,,
+Prince Edward Island,Province,1951,5.44,0.3,,
+Prince Edward Island,Province,1952,5.36,0.22,,
+Prince Edward Island,Province,1953,5.56,0.42,,
+Prince Edward Island,Province,1954,5.12,-0.02,,
+Prince Edward Island,Province,1955,4.71,-0.43,,
+Prince Edward Island,Province,1956,4.46,-0.68,,
+Prince Edward Island,Province,1957,4.73,-0.41,,
+Prince Edward Island,Province,1958,4.86,-0.28,,
+Prince Edward Island,Province,1959,4.63,-0.51,,
+Prince Edward Island,Province,1960,5.19,0.05,,
+Prince Edward Island,Province,1961,4.71,-0.43,,
+Prince Edward Island,Province,1962,4.15,-0.99,,
+Prince Edward Island,Province,1963,4.14,-1.0,,
+Prince Edward Island,Province,1964,4.17,-0.97,,
+Prince Edward Island,Province,1965,3.92,-1.22,,
+Prince Edward Island,Province,1966,5.13,-0.01,,
+Prince Edward Island,Province,1967,4.51,-0.63,,
+Prince Edward Island,Province,1968,4.39,-0.75,,
+Prince Edward Island,Province,1969,5.29,0.15,,
+Prince Edward Island,Province,1970,4.48,-0.66,,
+Prince Edward Island,Province,1971,4.69,-0.45,,
+Prince Edward Island,Province,1972,4.45,-0.69,,
+Prince Edward Island,Province,1973,6.19,1.05,,
+Prince Edward Island,Province,1974,5.09,-0.05,,
+Prince Edward Island,Province,1975,5.66,0.52,,
+Prince Edward Island,Province,1976,5.57,0.43,,
+Prince Edward Island,Province,1977,5.82,0.68,,
+Prince Edward Island,Province,1978,5.13,-0.01,,
+Prince Edward Island,Province,1979,6.17,1.03,,
+Prince Edward Island,Province,1980,4.85,-0.29,,
+Prince Edward Island,Province,1981,6.25,1.11,,
+Prince Edward Island,Province,1982,5.21,0.07,,
+Prince Edward Island,Province,1983,6.45,1.31,,
+Prince Edward Island,Province,1984,6.04,0.9,,
+Prince Edward Island,Province,1985,4.91,-0.23,,
+Prince Edward Island,Province,1986,4.81,-0.33,,
+Prince Edward Island,Province,1987,5.4,0.26,,
+Prince Edward Island,Province,1988,5.5,0.36,,
+Prince Edward Island,Province,1989,5.02,-0.12,,
+Prince Edward Island,Province,1990,5.97,0.83,,
+Prince Edward Island,Province,1991,5.59,0.45,,
+Prince Edward Island,Province,1992,4.72,-0.42,610.0,466.3
+Prince Edward Island,Province,1993,4.6,-0.54,590.0,446.4
+Prince Edward Island,Province,1994,5.39,0.25,645.0,483.4
+Prince Edward Island,Province,1995,5.71,0.57,610.0,453.8
+Prince Edward Island,Province,1996,5.86,0.72,590.0,434.7
+Prince Edward Island,Province,1997,4.99,-0.15,630.0,462.9
+Prince Edward Island,Province,1998,6.49,1.35,685.0,504.4
+Prince Edward Island,Province,1999,7.14,2.0,660.0,484.3
+Prince Edward Island,Province,2000,6.12,0.98,650.0,476.3
+Prince Edward Island,Province,2001,6.58,1.44,705.0,515.9
+Prince Edward Island,Province,2002,5.91,0.77,710.0,518.7
+Prince Edward Island,Province,2003,5.69,0.55,790.0,575.7
+Prince Edward Island,Province,2004,5.38,0.24,760.0,552.0
+Prince Edward Island,Province,2005,6.12,0.98,760.0,550.5
+Prince Edward Island,Province,2006,7.46,2.32,775.0,562.1
+Prince Edward Island,Province,2007,5.95,0.81,850.0,617.2
+Prince Edward Island,Province,2008,6.48,1.34,825.0,594.7
+Prince Edward Island,Province,2009,6.23,1.09,840.0,600.5
+Prince Edward Island,Province,2010,7.95,2.81,810.0,571.9
+Prince Edward Island,Province,2011,7.12,1.98,880.0,611.5
+Prince Edward Island,Province,2012,7.83,2.69,900.0,623.2
+Prince Edward Island,Province,2013,6.62,1.48,885.0,614.8
+Prince Edward Island,Province,2014,6.3,1.16,900.0,624.6
+Prince Edward Island,Province,2015,5.93,0.79,920.0,636.1
+Prince Edward Island,Province,2016,6.77,1.63,905.0,616.1
+Prince Edward Island,Province,2017,6.76,1.62,955.0,637.8
+Prince Edward Island,Province,2018,6.22,1.08,915.0,600.9
+Prince Edward Island,Province,2019,5.81,0.67,1020.0,654.7
+Prince Edward Island,Province,2020,7.11,1.97,1000.0,628.2
+Prince Edward Island,Province,2021,7.6,2.46,1080.0,666.1
+Prince Edward Island,Province,2022,7.45,2.31,1105.0,660.9
+Prince Edward Island,Province,2023,7.39,2.25,1070.0,615.9
+Prince Edward Island,Province,2024,8.17,3.03,,
+Prince Edward Island,Province,2025,7.39,2.25,,
+Quebec,Province,1950,-3.42,-0.68,,
+Quebec,Province,1951,-2.47,0.27,,
+Quebec,Province,1952,-1.81,0.93,,
+Quebec,Province,1953,-1.65,1.09,,
+Quebec,Province,1954,-2.66,0.08,,
+Quebec,Province,1955,-1.29,1.45,,
+Quebec,Province,1956,-3.52,-0.78,,
+Quebec,Province,1957,-2.53,0.21,,
+Quebec,Province,1958,-1.96,0.78,,
+Quebec,Province,1959,-2.64,0.1,,
+Quebec,Province,1960,-1.86,0.88,,
+Quebec,Province,1961,-2.08,0.66,,
+Quebec,Province,1962,-2.95,-0.21,,
+Quebec,Province,1963,-3.27,-0.53,,
+Quebec,Province,1964,-3.33,-0.59,,
+Quebec,Province,1965,-4.26,-1.52,,
+Quebec,Province,1966,-1.83,0.91,,
+Quebec,Province,1967,-3.42,-0.68,,
+Quebec,Province,1968,-2.16,0.58,,
+Quebec,Province,1969,-1.91,0.83,,
+Quebec,Province,1970,-2.83,-0.09,,
+Quebec,Province,1971,-2.62,0.12,,
+Quebec,Province,1972,-5.28,-2.54,,
+Quebec,Province,1973,-1.47,1.27,,
+Quebec,Province,1974,-3.64,-0.9,,
+Quebec,Province,1975,-2.49,0.25,,
+Quebec,Province,1976,-3.7,-0.96,,
+Quebec,Province,1977,-1.72,1.02,,
+Quebec,Province,1978,-3.68,-0.94,,
+Quebec,Province,1979,-2.1,0.64,,
+Quebec,Province,1980,-2.68,0.06,,
+Quebec,Province,1981,-0.83,1.91,,
+Quebec,Province,1982,-3.24,-0.5,,
+Quebec,Province,1983,-2.31,0.43,,
+Quebec,Province,1984,-2.33,0.41,,
+Quebec,Province,1985,-2.52,0.22,,
+Quebec,Province,1986,-3.13,-0.39,,
+Quebec,Province,1987,-1.57,1.17,,
+Quebec,Province,1988,-2.48,0.26,,
+Quebec,Province,1989,-3.46,-0.72,,
+Quebec,Province,1990,-2.89,-0.15,,
+Quebec,Province,1991,-2.65,0.09,,
+Quebec,Province,1992,-3.98,-1.24,31925.0,449.0
+Quebec,Province,1993,-3.18,-0.44,33065.0,462.0
+Quebec,Province,1994,-2.8,-0.06,33675.0,468.2
+Quebec,Province,1995,-1.98,0.76,33360.0,462.1
+Quebec,Province,1996,-2.03,0.71,32780.0,452.3
+Quebec,Province,1997,-2.74,-0.0,32895.0,452.2
+Quebec,Province,1998,-0.62,2.12,34735.0,476.1
+Quebec,Province,1999,-0.55,2.19,35360.0,482.8
+Quebec,Province,2000,-1.82,0.92,36950.0,502.2
+Quebec,Province,2001,-0.47,2.27,37750.0,510.4
+Quebec,Province,2002,-2.68,0.06,38245.0,514.0
+Quebec,Province,2003,-1.84,0.9,39690.0,530.2
+Quebec,Province,2004,-2.5,0.24,40765.0,541.0
+Quebec,Province,2005,-0.9,1.84,41535.0,547.8
+Quebec,Province,2006,0.2,2.94,42645.0,558.8
+Quebec,Province,2007,-1.91,0.83,43625.0,567.1
+Quebec,Province,2008,-1.39,1.35,44645.0,575.2
+Quebec,Province,2009,-1.51,1.23,46095.0,587.7
+Quebec,Province,2010,1.24,3.98,50955.0,642.6
+Quebec,Province,2011,-1.15,1.59,54985.0,686.9
+Quebec,Province,2012,-0.44,2.3,56695.0,703.4
+Quebec,Province,2013,-1.6,1.14,51500.0,635.1
+Quebec,Province,2014,-1.92,0.82,53415.0,655.6
+Quebec,Province,2015,-2.42,0.32,54255.0,663.6
+Quebec,Province,2016,-1.58,1.16,56025.0,681.2
+Quebec,Province,2017,-1.34,1.4,56575.0,682.2
+Quebec,Province,2018,-2.68,0.06,56320.0,671.5
+Quebec,Province,2019,-1.83,0.91,57360.0,676.2
+Quebec,Province,2020,-1.08,1.66,52655.0,615.8
+Quebec,Province,2021,0.45,3.19,58420.0,681.5
+Quebec,Province,2022,-1.06,1.68,59195.0,682.8
+Quebec,Province,2023,0.18,2.92,60140.0,681.7
+Quebec,Province,2024,1.27,4.01,,
+Quebec,Province,2025,-0.55,2.19,,
+Saskatchewan,Province,1950,-2.21,-2.63,,
+Saskatchewan,Province,1951,-1.87,-2.29,,
+Saskatchewan,Province,1952,1.16,0.74,,
+Saskatchewan,Province,1953,1.09,0.67,,
+Saskatchewan,Province,1954,0.32,-0.1,,
+Saskatchewan,Province,1955,-0.82,-1.24,,
+Saskatchewan,Province,1956,-0.49,-0.91,,
+Saskatchewan,Province,1957,-0.14,-0.56,,
+Saskatchewan,Province,1958,0.98,0.56,,
+Saskatchewan,Province,1959,-0.19,-0.61,,
+Saskatchewan,Province,1960,0.53,0.11,,
+Saskatchewan,Province,1961,0.86,0.44,,
+Saskatchewan,Province,1962,0.43,0.01,,
+Saskatchewan,Province,1963,1.15,0.73,,
+Saskatchewan,Province,1964,0.8,0.38,,
+Saskatchewan,Province,1965,-0.45,-0.87,,
+Saskatchewan,Province,1966,-0.41,-0.83,,
+Saskatchewan,Province,1967,-0.5,-0.92,,
+Saskatchewan,Province,1968,0.49,0.07,,
+Saskatchewan,Province,1969,-0.16,-0.58,,
+Saskatchewan,Province,1970,-0.43,-0.85,,
+Saskatchewan,Province,1971,0.14,-0.28,,
+Saskatchewan,Province,1972,-1.42,-1.84,,
+Saskatchewan,Province,1973,1.11,0.69,,
+Saskatchewan,Province,1974,-0.11,-0.53,,
+Saskatchewan,Province,1975,-0.13,-0.55,,
+Saskatchewan,Province,1976,1.19,0.77,,
+Saskatchewan,Province,1977,1.09,0.67,,
+Saskatchewan,Province,1978,-0.39,-0.81,,
+Saskatchewan,Province,1979,-0.53,-0.95,,
+Saskatchewan,Province,1980,0.93,0.51,,
+Saskatchewan,Province,1981,2.73,2.31,,
+Saskatchewan,Province,1982,-1.29,-1.71,,
+Saskatchewan,Province,1983,0.7,0.28,,
+Saskatchewan,Province,1984,1.0,0.58,,
+Saskatchewan,Province,1985,-0.38,-0.8,,
+Saskatchewan,Province,1986,1.32,0.9,,
+Saskatchewan,Province,1987,3.18,2.76,,
+Saskatchewan,Province,1988,1.27,0.85,,
+Saskatchewan,Province,1989,-0.1,-0.52,,
+Saskatchewan,Province,1990,0.39,-0.03,,
+Saskatchewan,Province,1991,1.15,0.73,,
+Saskatchewan,Province,1992,1.0,0.58,4355.0,433.8
+Saskatchewan,Province,1993,0.77,0.35,4580.0,454.9
+Saskatchewan,Province,1994,0.53,0.11,4425.0,438.3
+Saskatchewan,Province,1995,0.27,-0.15,4265.0,420.5
+Saskatchewan,Province,1996,-1.29,-1.71,4335.0,425.4
+Saskatchewan,Province,1997,1.25,0.83,4465.0,438.6
+Saskatchewan,Province,1998,2.4,1.98,4600.0,452.2
+Saskatchewan,Province,1999,2.03,1.61,4765.0,469.7
+Saskatchewan,Province,2000,0.45,0.03,4750.0,471.4
+Saskatchewan,Province,2001,2.33,1.91,4925.0,492.3
+Saskatchewan,Province,2002,0.16,-0.26,4885.0,490.0
+Saskatchewan,Province,2003,0.94,0.52,4910.0,492.8
+Saskatchewan,Province,2004,-0.12,-0.54,5080.0,509.4
+Saskatchewan,Province,2005,1.67,1.25,5010.0,504.3
+Saskatchewan,Province,2006,2.49,2.07,4890.0,492.8
+Saskatchewan,Province,2007,1.04,0.62,5195.0,518.4
+Saskatchewan,Province,2008,0.1,-0.32,5300.0,521.0
+Saskatchewan,Province,2009,0.03,-0.39,5275.0,509.8
+Saskatchewan,Province,2010,1.98,1.56,5205.0,495.0
+Saskatchewan,Province,2011,1.46,1.04,5400.0,506.7
+Saskatchewan,Province,2012,1.78,1.36,5430.0,501.4
+Saskatchewan,Province,2013,0.15,-0.27,5590.0,508.7
+Saskatchewan,Province,2014,-0.11,-0.53,5495.0,494.2
+Saskatchewan,Province,2015,2.18,1.76,5495.0,489.7
+Saskatchewan,Province,2016,2.45,2.03,5655.0,498.0
+Saskatchewan,Province,2017,1.6,1.18,5660.0,493.3
+Saskatchewan,Province,2018,0.17,-0.25,5740.0,496.4
+Saskatchewan,Province,2019,-0.06,-0.48,6085.0,522.7
+Saskatchewan,Province,2020,0.65,0.23,5630.0,482.3
+Saskatchewan,Province,2021,1.56,1.14,6170.0,528.4
+Saskatchewan,Province,2022,0.29,-0.13,6440.0,546.3
+Saskatchewan,Province,2023,2.7,2.28,6660.0,550.3
+Saskatchewan,Province,2024,2.13,1.71,,
+Saskatchewan,Province,2025,1.38,0.96,,
+Yukon,Territory,1950,-7.04,-0.66,,
+Yukon,Territory,1951,-7.22,-0.84,,
+Yukon,Territory,1952,-6.45,-0.07,,
+Yukon,Territory,1953,-6.15,0.23,,
+Yukon,Territory,1954,-6.7,-0.32,,
+Yukon,Territory,1955,-7.96,-1.58,,
+Yukon,Territory,1956,-7.77,-1.39,,
+Yukon,Territory,1957,-5.23,1.15,,
+Yukon,Territory,1958,-5.63,0.75,,
+Yukon,Territory,1959,-7.48,-1.1,,
+Yukon,Territory,1960,-6.39,-0.01,,
+Yukon,Territory,1961,-7.94,-1.56,,
+Yukon,Territory,1962,-6.24,0.14,,
+Yukon,Territory,1963,-6.23,0.15,,
+Yukon,Territory,1964,-8.1,-1.72,,
+Yukon,Territory,1965,-7.32,-0.94,,
+Yukon,Territory,1966,-8.24,-1.86,,
+Yukon,Territory,1967,-6.54,-0.16,,
+Yukon,Territory,1968,-6.47,-0.09,,
+Yukon,Territory,1969,-6.25,0.13,,
+Yukon,Territory,1970,-6.31,0.07,,
+Yukon,Territory,1971,-7.78,-1.4,,
+Yukon,Territory,1972,-8.14,-1.76,,
+Yukon,Territory,1973,-7.09,-0.71,,
+Yukon,Territory,1974,-7.26,-0.88,,
+Yukon,Territory,1975,-7.34,-0.96,,
+Yukon,Territory,1976,-5.35,1.03,,
+Yukon,Territory,1977,-5.36,1.02,,
+Yukon,Territory,1978,-5.07,1.31,,
+Yukon,Territory,1979,-5.84,0.54,,
+Yukon,Territory,1980,-5.95,0.43,,
+Yukon,Territory,1981,-4.04,2.34,,
+Yukon,Territory,1982,-7.56,-1.18,,
+Yukon,Territory,1983,-6.66,-0.28,,
+Yukon,Territory,1984,-5.9,0.48,,
+Yukon,Territory,1985,-5.76,0.62,,
+Yukon,Territory,1986,-5.57,0.81,,
+Yukon,Territory,1987,-4.38,2.0,,
+Yukon,Territory,1988,-5.15,1.23,,
+Yukon,Territory,1989,-5.11,1.27,,
+Yukon,Territory,1990,-6.45,-0.07,,
+Yukon,Territory,1991,-5.25,1.13,,
+Yukon,Territory,1992,-6.12,0.26,50.0,166.2
+Yukon,Territory,1993,-3.92,2.46,60.0,197.8
+Yukon,Territory,1994,-5.76,0.62,60.0,202.1
+Yukon,Territory,1995,-5.2,1.18,60.0,197.1
+Yukon,Territory,1996,-7.59,-1.21,75.0,239.0
+Yukon,Territory,1997,-5.15,1.23,65.0,204.4
+Yukon,Territory,1998,-4.89,1.49,65.0,208.7
+Yukon,Territory,1999,-5.96,0.42,100.0,324.8
+Yukon,Territory,2000,-5.67,0.71,80.0,262.9
+Yukon,Territory,2001,-5.11,1.27,85.0,281.8
+Yukon,Territory,2002,-4.82,1.56,115.0,379.1
+Yukon,Territory,2003,-5.28,1.1,85.0,274.7
+Yukon,Territory,2004,-4.93,1.45,105.0,333.8
+Yukon,Territory,2005,-4.01,2.37,110.0,344.8
+Yukon,Territory,2006,-5.43,0.95,90.0,278.9
+Yukon,Territory,2007,-5.47,0.91,110.0,337.9
+Yukon,Territory,2008,-6.09,0.29,95.0,287.1
+Yukon,Territory,2009,-5.4,0.98,145.0,429.8
+Yukon,Territory,2010,-3.99,2.39,140.0,404.6
+Yukon,Territory,2011,-5.23,1.15,145.0,410.0
+Yukon,Territory,2012,-5.92,0.46,140.0,387.3
+Yukon,Territory,2013,-4.78,1.6,145.0,397.8
+Yukon,Territory,2014,-4.14,2.24,130.0,350.5
+Yukon,Territory,2015,-3.61,2.77,170.0,451.3
+Yukon,Territory,2016,-3.08,3.3,170.0,441.0
+Yukon,Territory,2017,-4.27,2.11,165.0,417.4
+Yukon,Territory,2018,-4.45,1.93,185.0,457.9
+Yukon,Territory,2019,-3.45,2.93,175.0,424.9
+Yukon,Territory,2020,-5.63,0.75,175.0,417.1
+Yukon,Territory,2021,-5.47,0.91,155.0,360.8
+Yukon,Territory,2022,-4.73,1.65,210.0,478.7
+Yukon,Territory,2023,-3.0,3.38,195.0,429.3
+Yukon,Territory,2024,-4.44,1.94,,
+Yukon,Territory,2025,-3.92,2.46,,

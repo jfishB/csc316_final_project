@@ -1,0 +1,171 @@
+/* ---- Climate-first story: new styles on top of app.css ---- */
+.climate-text { color: var(--c-climate); }
+.card--climate { --accent-text: var(--c-climate); --accent: var(--c-climate); }
+.loading { font: 400 0.85rem var(--sans); color: var(--muted); }
+.data-error { max-width: var(--text-width); margin: 24px auto; font: 400 0.9rem var(--sans); }
+
+/* Part 1: risk reveal */
+.risk-scrolly .scrolly-graphic { gap: 14px; }
+.risk-meter { display: flex; align-items: center; gap: 14px; }
+.meter-cells { display: flex; gap: 5px; }
+.meter-cells .cell { width: 22px; height: 22px; background: var(--placeholder); border: 1px solid var(--rule); transition: background 0.5s, border-color 0.5s, transform 0.5s; }
+.meter-cells .cell.on { background: var(--muted); border-color: var(--muted); opacity: 0.55; }
+.meter-cells .cell.climate { background: var(--c-climate); border-color: var(--c-climate); opacity: 1; transform: scale(1.08); }
+.meter-cells .cell.indirect { background: var(--c-climate-soft); border-color: var(--c-climate); opacity: 1; }
+.meter-label { font: 400 0.95rem/1.3 var(--sans); margin: 0; }
+.meter-label strong { font-size: 1.2rem; }
+
+.risk-grid.compact { grid-template-columns: repeat(auto-fill, minmax(190px, 1fr)); gap: 12px 14px; }
+.risk-grid.compact .risk-card { background: var(--paper); padding: 10px 10px 8px; border-top-width: 3px; transition: border-color 0.5s, opacity 0.5s, background 0.5s; }
+.risk-grid.compact .risk-card h3 { font-size: 1rem; }
+.risk-grid.compact .risk-card p { font-size: 0.76rem; line-height: 1.4; margin-bottom: 6px !important; }
+.risk-grid.compact .risk-kind { font-size: 0.64rem; }
+.risk-card--climate { border-top-color: var(--c-climate); background: color-mix(in srgb, var(--c-climate-soft) 45%, var(--paper)) !important; }
+.risk-card--indirect { border-top-color: var(--c-climate); border-top-style: dashed; }
+.risk-card.dim { opacity: 0.35; }
+@media (max-height: 860px) and (min-width: 761px) { .risk-grid.compact .risk-text { display: none; } }
+@media (max-width: 760px) {
+  .risk-grid.compact { grid-template-columns: 1fr 1fr; gap: 8px; }
+  .risk-grid.compact .risk-text, .risk-grid.compact .risk-sites, .risk-grid.compact .risk-kind { display: none; }
+  .risk-grid.compact .risk-card h3 { font-size: 0.85rem; }
+  .risk-grid.compact .tag { font-size: 0.62rem; }
+  .meter-cells .cell { width: 16px; height: 16px; }
+}
+
+/* Part 2: stat tiles and dot strip */
+.stat-row { display: grid; grid-template-columns: repeat(auto-fit, minmax(200px, 1fr)); gap: 16px; margin: 8px 0 20px; }
+.stat { border-top: 3px solid var(--c-climate); padding-top: 10px; }
+.stat-num { font: 600 clamp(1.8rem, 3.4vw, 2.6rem)/1.05 var(--serif); color: var(--c-climate); margin: 0 0 6px !important; font-feature-settings: "lnum" 1; font-variant-numeric: tabular-nums; }
+.stat-sub { font: 400 0.82rem/1.4 var(--sans); color: var(--muted); margin: 0 !important; }
+.dotstrip { width: 100%; }
+.dotstrip svg { display: block; overflow: visible; }
+.dotstrip .moving { transition: cx 0.5s ease; }
+.dotstrip .ds-dot { cursor: pointer; }
+.dotstrip .ds-dot:hover { opacity: 0.8; }
+
+/* Part 3: HTML bar chart (CSS transitions on width) */
+.hbars { display: grid; gap: 6px; margin: 8px 0 14px; }
+.hbar { display: grid; grid-template-columns: 160px minmax(0, 1fr) 56px; align-items: center; gap: 10px; font: 400 0.85rem/1.2 var(--sans); }
+.hbar.climate { font-weight: 600; }
+.hbar.climate .hbar-label { color: var(--c-climate); }
+.hbar-label { text-align: right; }
+.hbar-track { position: relative; height: 22px; }
+.hbar.climate .hbar-track { height: 34px; }
+.hbar-fill { position: absolute; inset: 0 auto 0 0; background: var(--green-soft); transition: width 0.5s ease; }
+.hbar.climate .hbar-fill { background: var(--c-climate); }
+.hbar-fill.hatch { background: repeating-linear-gradient(45deg, var(--muted) 0 2px, transparent 2px 6px) !important; }
+.hbar-tick { position: absolute; top: -3px; bottom: -3px; width: 2px; margin-left: -1px; background: var(--ink); transition: left 0.5s ease; }
+.hbar-value { font-variant-numeric: tabular-nums; color: var(--muted); }
+.hbar.climate .hbar-value { color: var(--ink); }
+@media (max-width: 640px) { .hbar { grid-template-columns: 110px minmax(0, 1fr) 46px; font-size: 0.78rem; } }
+.toggle { font: 600 0.85rem var(--sans); color: var(--ink); background: var(--paper); border: 1px solid var(--ink); border-radius: 4px; padding: 8px 14px; cursor: pointer; }
+.toggle:hover { background: var(--placeholder); }
+.toggle:focus-visible { outline: 2px solid var(--ink); outline-offset: 2px; }
+
+/* Part 4: map transitions */
+.tile .shape { transition: fill 0.6s, stroke-width 0.2s; }
+.tile { transition: opacity 0.6s; }
+.tile .label { transition: fill 0.6s; }
+.map-legend .tick text { fill: var(--muted); font: 11px var(--sans); }
+@media (prefers-reduced-motion: reduce) {
+  .tile, .tile .shape, .tile .label, .hbar-fill, .hbar-tick, .dotstrip .moving, .meter-cells .cell, .risk-card { transition: none !important; }
+}
+
+/* The message */
+.message { background: var(--band); }
+.message-big { font: 600 clamp(2rem, 4.6vw, 3.4rem)/1.08 var(--serif) !important; letter-spacing: -0.02em; max-width: 22ch !important; margin: 8px auto 40px !important; text-wrap: balance; color: var(--ink); }
+
+.findings { list-style: none; padding: 0; margin: 0 auto 40px; display: grid; gap: 22px; }
+.findings li { display: grid; grid-template-columns: 7.5rem minmax(0, 1fr); gap: 18px; align-items: baseline; border-top: 1px solid var(--rule); padding-top: 16px; }
+.findings p { margin: 0 !important; }
+.finding-num { font: 600 1.7rem/1 var(--serif); color: var(--c-climate); font-feature-settings: "lnum" 1; }
+@media (max-width: 560px) { .findings li { grid-template-columns: 1fr; gap: 6px; } }
+.actions { padding-left: 1.1em; margin: 0 auto 32px; }
+.actions li { margin-bottom: 0.5em; }
+.closing { color: var(--c-climate); }
+.fine { font: 400 0.8rem/1.5 var(--sans); color: var(--muted); }
+
+/* What we asked: keyword survey linked to the story parts */
+.chapter > .survey-wide { max-width: 52rem; }
+.sv-key { display: inline-flex; align-items: center; gap: 6px; margin-left: 10px; color: var(--c-climate); font-weight: 600; }
+.sv-sw { width: 12px; height: 12px; display: inline-block; background: var(--c-climate); }
+.sv-list { list-style: none; margin: 0; padding: 0; display: grid; gap: 4px; }
+.sv-list li { display: grid; grid-template-columns: minmax(0, 15rem) minmax(0, 1fr) 4.5rem 4.8rem; gap: 14px; align-items: center; padding: 8px 0; border-top: 1px solid var(--rule); font-family: var(--sans); }
+.sv-text { display: flex; flex-direction: column; gap: 2px; }
+.sv-key-word { font: 600 1.05rem/1.2 var(--serif); }
+.sv-q { font: 400 0.72rem/1.35 var(--sans); color: var(--muted); }
+.sv-bar { height: 14px; background: var(--placeholder); }
+.sv-bar i { display: block; height: 100%; background: var(--green-soft); transition: width 0.6s; }
+.sv-list li.climate .sv-key-word { color: var(--c-climate); }
+.sv-list li.climate .sv-bar i { background: var(--c-climate); }
+.sv-n { font: 600 0.9rem var(--sans); font-variant-numeric: tabular-nums; text-align: right; }
+.sv-n span { font-weight: 400; color: var(--muted); font-size: 0.78rem; }
+.sv-part { font: 600 0.75rem var(--sans); color: var(--green-text); text-decoration: none; white-space: nowrap; }
+.sv-list li.climate .sv-part { color: var(--c-climate); }
+.sv-part:hover { text-decoration: underline; }
+@media (max-width: 640px) {
+  .sv-list li { grid-template-columns: minmax(0, 1fr) auto; gap: 6px 10px; }
+  .sv-text { grid-column: 1 / -1; }
+  .sv-part { grid-column: 1 / -1; }
+}
+
+/* Connecting the last parts */
+.bridge { font: 400 1.02rem/1.55 var(--serif); border-left: 3px solid var(--c-climate); padding-left: 14px; }
+.bridge a { color: var(--c-climate); font-weight: 600; text-decoration: none; white-space: nowrap; }
+.bridge a:hover { text-decoration: underline; }
+.tile.picked .shape { stroke: var(--ink) !important; stroke-width: 3 !important; }
+.recap { list-style: none; padding: 0; margin: 0 auto 40px; display: grid; gap: 0; }
+.recap li { display: grid; grid-template-columns: 5.5rem minmax(0, 1fr); gap: 16px; padding: 14px 0; border-top: 1px solid var(--rule); }
+.recap li:last-child { border-bottom: 1px solid var(--rule); }
+.recap .rp { font: 600 0.75rem/1.6 var(--sans); color: var(--c-climate); text-decoration: none; text-transform: uppercase; letter-spacing: 0.05em; }
+.recap p { margin: 0 !important; }
+.answers { display: grid; gap: 18px; margin: 0 auto 36px; }
+.answers .qa { border-top: 3px solid var(--c-climate); padding-top: 10px; }
+.answers .q { font: 600 0.8rem/1.4 var(--sans); color: var(--c-climate); margin: 0 0 4px !important; }
+.answers .a { margin: 0 !important; }
+
+/* Part 2: exposure panels (smoke dumbbell + two ranked bar charts) */
+.ex-grid { display: grid; grid-template-columns: 1fr 1fr; gap: 28px 36px; margin: 8px 0 18px; }
+.ex-panel { min-width: 0; border-top: 3px solid var(--c-climate); padding-top: 10px; font-family: var(--sans); }
+.ex-panel--smoke { grid-column: 1 / -1; }
+.ex-panel p { margin: 0 !important; }
+.ex-kicker { font: 600 0.72rem/1.4 var(--sans); text-transform: uppercase; letter-spacing: 0.06em; color: var(--muted); }
+.ex-num { font: 600 clamp(1.8rem, 3.4vw, 2.5rem)/1.05 var(--serif); color: var(--c-climate); font-variant-numeric: tabular-nums; margin: 4px 0 !important; }
+.ex-sub { font: 400 0.8rem/1.4 var(--sans); color: var(--muted); margin-bottom: 10px !important; }
+.ex-axis { font: 400 0.72rem var(--sans); color: var(--muted); margin-top: 6px !important; }
+.ex-panel .key { margin: 0 0 6px; }
+
+.db-rows, .rk-rows { display: grid; gap: 2px; }
+.db-row, .rk-row { display: grid; align-items: center; gap: 10px; cursor: pointer; border-radius: 4px; padding: 0 4px; }
+.db-row { grid-template-columns: 13rem minmax(0, 1fr) 3.2rem; min-height: 30px; font-size: 0.85rem; }
+.rk-row { grid-template-columns: 7.5rem minmax(0, 1fr) 4rem; min-height: 22px; font-size: 0.78rem; }
+.db-row:hover, .rk-row:hover { background: var(--placeholder); }
+.db-row:focus-visible, .rk-row:focus-visible { outline: 2px solid var(--ink); outline-offset: 1px; }
+.db-row.canada { cursor: default; border-top: 1px solid var(--rule); margin-top: 4px; padding-top: 4px; font-style: italic; }
+.db-row.canada:hover { background: none; }
+.db-label, .rk-label { text-align: right; color: var(--ink); white-space: nowrap; overflow: hidden; text-overflow: ellipsis; }
+.db-value, .rk-value { font-variant-numeric: tabular-nums; color: var(--muted); }
+.mine .db-label, .mine .rk-label, .mine .db-value, .mine .rk-value { font-weight: 700; color: var(--ink); }
+
+/* dumbbell: ring = usual, dot = 2023, line between */
+.db-track { position: relative; height: 20px; }
+.db-track::before { content: ""; position: absolute; left: 0; right: 0; top: 50%; border-top: 1px solid var(--rule); }
+.db-link { position: absolute; top: 50%; height: 2px; margin-top: -1px; background: color-mix(in srgb, var(--muted) 45%, transparent); transition: left 0.5s, width 0.5s; }
+.db-usual, .db-2023 { position: absolute; top: 50%; width: 12px; height: 12px; margin: -6px 0 0 -6px; border-radius: 50%; }
+.db-usual { border: 2px solid var(--muted); background: var(--paper); }
+.db-2023 { background: var(--muted); box-shadow: 0 0 0 2px var(--paper); }
+.mine .db-link { background: var(--c-climate); height: 3px; margin-top: -1.5px; }
+.mine .db-usual { border-color: var(--c-climate); }
+.mine .db-2023 { background: var(--c-climate); width: 16px; height: 16px; margin: -8px 0 0 -8px; }
+
+/* ranked bars: 4px rounded data end, grey others, orange for your province */
+.rk-track { position: relative; height: 14px; }
+.rk-bar { position: absolute; left: 0; top: 0; bottom: 0; background: color-mix(in srgb, var(--muted) 35%, transparent); border-radius: 0 4px 4px 0; transition: background 0.3s; }
+.mine .rk-bar { background: var(--c-climate); }
+.rk-avg { position: absolute; top: -2px; bottom: -2px; width: 2px; margin-left: -1px; background: var(--ink); }
+
+@media (max-width: 760px) {
+  .ex-grid { grid-template-columns: 1fr; }
+  .db-row { grid-template-columns: 8.5rem minmax(0, 1fr) 2.8rem; font-size: 0.75rem; }
+}
+@media (prefers-reduced-motion: reduce) { .db-link, .rk-bar { transition: none !important; } }

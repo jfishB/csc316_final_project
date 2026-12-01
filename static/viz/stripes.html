@@ -104,7 +104,8 @@
     font-variant-numeric: tabular-nums; white-space: nowrap;
   }
   /* Embedded in the story page: hide this page's own title, intro and source line */
-  .embed main { padding: 0; }
+  /* 4px side padding leaves room for focus outlines (2px + 2px offset), which the iframe edge would otherwise clip */
+  .embed main { padding: 0 4px; }
   .embed main > h1, .embed .lede, .embed .source { display: none; }
 </style>
 <style>html, body { background: transparent !important; }</style>

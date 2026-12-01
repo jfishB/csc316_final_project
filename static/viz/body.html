@@ -191,7 +191,8 @@
     font-variant-numeric: tabular-nums; max-width: 260px;
   }
   .embed body { overflow: hidden; }
-  .embed main { padding: 0 0 4px; }
+  /* 4px side padding leaves room for focus outlines (2px + 2px offset), which the iframe edge would otherwise clip */
+  .embed main { padding: 0 4px 4px; }
   .embed main > h1, .embed .lede, .embed .source { display: none; }
 </style>
 <style>html, body { background: transparent !important; }</style>

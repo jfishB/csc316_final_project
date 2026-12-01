@@ -1,11 +1,11 @@
 <script>
-  import { RISKS, CLIMATE_COUNT } from "#lib/risks.js";
-  import { warmingByRegion, smokeRatio, siteBars, fmt1, signed } from "#lib/data.js";
+  import { RISKS, CLIMATE_COUNT } from "$lib/risks.js";
+  import { warmingByRegion, smokeRatio, siteBars, fmt1, signed } from "$lib/data.js";
 
   let { data, province } = $props();
 
   const warming = $derived(data ? warmingByRegion(data.py) : null);
-  const ratio = $derived(smokeRatio(data?.pmRegion, province));
+  const ratio = $derived(smokeRatio(province));
   const bars = $derived(data ? siteBars(data.profile, province) : []);
   const lung = $derived(bars.find(b => b.site === "lung"));
   const melanoma = $derived(bars.find(b => b.site === "melanoma"));
@@ -29,15 +29,15 @@
   <ol class="recap">
     <li>
       <a class="rp" href="#risks">Part 1</a>
-      <p><strong>{CLIMATE_COUNT} of {RISKS.length} main cancer risks are climate-linked.</strong> Smoke, sun and disrupted care directly, and body weight and activity indirectly.</p>
+      <p><strong>{CLIMATE_COUNT} of the {RISKS.length} factors we explored are climate-linked.</strong> Smoke, sun and disrupted care more directly, and body weight and activity indirectly.</p>
     </li>
     <li>
       <a class="rp" href="#your-risks">Part 2</a>
       <p>
         {#if warming}
-          <strong>The exposure is already here.</strong> {province} has warmed {signed(warming[province])} °C since 1950–1979, and in 2023 its smoke was {smokeText}. Across the Prairies and the North, smoke more than doubled.
+          <strong>The exposure is already here.</strong> {province} has warmed {signed(warming[province])} °C compared to 1950–1979, and in 2023 its fine particle pollution was {smokeText}. Across the Prairies and the North, fine particle levels more than doubled.
         {:else}
-          <strong>The exposure is already here.</strong> In 2023, smoke in the Prairies and the North more than doubled.
+          <strong>The exposure is already here.</strong> In 2023, fine particle levels in the Prairies and the North more than doubled.
         {/if}
       </p>
     </li>
@@ -45,15 +45,15 @@
       <a class="rp" href="#your-rates">Part 3</a>
       <p>
         {#if lung && melanoma}
-          <strong>The linked cancers don’t follow it yet.</strong> In {province}, lung cancer is {vs(lung)} the Canadian rate and melanoma is {vs(melanoma)} it. Lung cancer still follows past smoking. Melanoma is highest in the two warmest provinces.
+          <strong>Cancer rates don’t follow the same pattern.</strong> In {province}, the lung cancer rate is {vs(lung)} the Canadian rate and the melanoma rate is {vs(melanoma)} it. Past smoking still matters for lung cancer. Melanoma is highest in the two warmest provinces.
         {:else}
-          <strong>The linked cancers don’t follow it yet.</strong> Lung cancer still follows past smoking. Melanoma is highest in the two warmest provinces.
+          <strong>Cancer rates don’t follow the same pattern.</strong> Past smoking still matters for lung cancer. Melanoma is highest in the two warmest provinces.
         {/if}
       </p>
     </li>
     <li>
       <a class="rp" href="#bigger-picture">Part 4</a>
-      <p><strong>Because cancer takes decades.</strong> Today’s rates reflect age and old exposures. Any effect of this decade’s smoke and heat is still ahead of us, so waiting for it to show up in the data means waiting too long.</p>
+      <p><strong>Cancer takes time to develop.</strong> Today’s rates reflect age and past exposures. The effects of this decade’s smoke and heat may take years to show up, so waiting for them could mean waiting too long.</p>
     </li>
   </ol>
 
@@ -61,17 +61,17 @@
   <div class="answers">
     <div class="qa">
       <p class="q">Have climate change and cancer rates been rising at the same pace?</p>
-      <p class="a">Both have risen, but not together. Temperatures climbed steadily, while diagnoses nearly doubled mostly because Canada grew and got older.</p>
+      <p class="a">Temperatures have risen, and cancer diagnoses nearly doubled as Canada grew and got older. Counts alone don’t tell us how cancer rates have changed.</p>
     </div>
     <div class="qa">
       <p class="q">Are the fastest-warming provinces seeing the biggest changes in cancer?</p>
-      <p class="a">Not yet. The territories warmed fastest and have the lowest rates, since they have the youngest populations. Their exposure is rising now, so they are the places to watch.</p>
+      <p class="a">The territories warmed fastest and have the lowest rates today, but that doesn’t tell us how much their rates have changed. Their younger populations may help explain the low rates. Their exposure is rising now, so they are the places to watch.</p>
     </div>
     <div class="qa">
       <p class="q">How does my province compare?</p>
       <p class="a">
         {#if warming && lung}
-          {province}: warmed {signed(warming[province])} °C, smoke in 2023 {smokeText}, lung cancer {vs(lung)} the Canadian rate. Change the province in Part 2 and this summary updates.
+          {province}: warmed {signed(warming[province])} °C, fine particle pollution in 2023 {smokeText}, lung cancer rate {vs(lung)} the Canadian rate. Change the province in Part 2 and this summary updates.
         {:else}
           Pick your province in Part 2 and this summary updates.
         {/if}
@@ -82,10 +82,10 @@
   <h3 class="sub">What you can do</h3>
   <ul class="actions">
     <li><strong>On smoky days,</strong> check the Air Quality Health Index and spend less time outside.</li>
-    <li><strong>As summers get hotter,</strong> cover up, use sunscreen and seek shade.</li>
+    <li><strong>When spending time outside,</strong> cover up, use sunscreen and seek shade.</li>
     <li><strong>Keep your screening appointments,</strong> and rebook them if extreme weather gets in the way.</li>
   </ul>
 
-  <p class="pull closing">We can’t see climate’s effect on cancer in the data yet. By the time we can, the exposure will already have happened.</p>
+  <p class="pull closing">The effects of today’s exposures may take years to show up in cancer rates. By then, the exposure will already have happened.</p>
   <p class="fine">Our data shows what happened, not why. Rates are not age-adjusted, risk factors come from different years, and counts shift with registry changes and screening gaps. See Methods.</p>
 </section>

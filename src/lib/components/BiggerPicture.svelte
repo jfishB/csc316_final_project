@@ -1,7 +1,7 @@
 <script>
   import * as d3 from "d3";
-  import { mapRegions, rewind, signed } from "#lib/data.js";
-  import { scrollySteps } from "#lib/scrolly.js";
+  import { mapRegions, rewind, signed } from "$lib/data.js";
+  import { scrollySteps } from "$lib/scrolly.js";
   import Viz from "./Viz.svelte";
   import Tooltip from "./Tooltip.svelte";
 
@@ -70,27 +70,27 @@
   const showTip = (e, d) => {
     const note = d.rateYears.length < 5 ? ` (${d.rateYears.join(", ")} only)` : "";
     tip = { show: true, x: e.clientX, y: e.clientY,
-      html: `<strong>${d.name}</strong><br>Warmed ${signed(d.warming)} °C since 1950–1979<br>Average ${d3.format(".1f")(d.temp)} °C, 2019–2023<br>Cancer rate ${d3.format(".0f")(d.rate)} per 100,000${note}` };
+      html: `<strong>${d.name}</strong><br>Warmed ${signed(d.warming)} °C compared to 1950–1979<br>Average ${d3.format(".1f")(d.temp)} °C, 2019–2023<br>Cancer rate ${d3.format(".0f")(d.rate)} per 100,000${note}` };
   };
   const hide = () => (tip = { ...tip, show: false });
 </script>
 
 <section class="chapter" id="bigger-picture">
   <div class="chapter-head"><span class="chapter-num">4</span><h2>Why the rates don’t show it yet</h2></div>
-  <p>Parts 2 and 3 left a puzzle: exposure to smoke and heat is rising, but cancer rates don’t follow it. To see why, we zoom out from one province to all of Canada, and from today back to 1950.</p>
+  <p>Parts 2 and 3 left a puzzle: exposure to smoke and heat is rising, but cancer rates don’t follow the same pattern. To see why, we zoom out from one province to all of Canada, and from today back to 1950.</p>
 
   <h3 class="sub">The exposure: Canada is warming everywhere</h3>
-  <p>Every province and territory has warmed since 1950. Nationally, the pace has picked up since 1992 to about 0.5 °C per decade, and 2010, 2023 and 2024 were the three warmest years on record.</p>
+  <p>Every province and territory has warmed since 1950. Nationally, warming has picked up to about 0.5 °C per decade since 1992. 2010, 2023 and 2024 were the three warmest years on record.</p>
   <figure class="wide">
     <Viz src="viz/stripes.html" title="Warming stripes for Canada’s 13 provinces and territories, 1950 to 2025" />
-    <figcaption>Each stripe is one year, coloured by how far it was from that region’s 1961–1990 average. Sort the rows or hover for exact values.</figcaption>
+    <figcaption>Each stripe is one year, coloured by how much warmer or colder it was than that region’s 1961–1990 average. Sort the rows or hover for exact values.</figcaption>
   </figure>
 
   <h3 class="sub">The rates: rising too, but for other reasons</h3>
-  <p>Over the same period, new cancer diagnoses nearly doubled, from about 114,000 in 1992 to 226,500 in 2023, while Canada’s population grew and got older. Registry changes added jumps, in Newfoundland and Labrador in 2006 and Ontario from 2010. In 2020, when screening paused during the pandemic, about 15,000 fewer cancers were found than in 2019, and by 2021 diagnoses reached a new high.</p>
+  <p>From 1992 to 2023, new cancer diagnoses nearly doubled, from about 114,000 in 1992 to 226,500 in 2023, while Canada’s population grew and got older. Changes in how cases were recorded added jumps in Newfoundland and Labrador in 2006 and Ontario from 2010. In 2020, when screening was disrupted during the pandemic, about 15,000 fewer cancers were diagnosed than in 2019. By 2021, diagnoses reached a new high.</p>
 
   <h3 class="sub">The map: they don’t match yet</h3>
-  <p>If warming raised cancer rates quickly, the fastest-warming places would have the highest rates. Scroll to compare them. {province} is outlined.</p>
+  <p>Do the fastest-warming places also have the highest cancer rates? Scroll to compare them. {province} is outlined.</p>
 
   <div class="scrolly wide" id="map-scrolly">
     <div class="scrolly-graphic">
@@ -154,7 +154,7 @@
       <div class="step" data-step="3" class:is-active={stepIndex === 3}><div class="card card--rate">
         <p class="kicker">03 / 06 · Cancer rate</p>
         <p class="figure">712 vs 228</p>
-        <p>Now colour the map by cancer. Newfoundland and Labrador has the highest rate, about 712 new cases per 100,000 people a year. Nunavut has the lowest.</p>
+        <p>Now colour the map by cancer rate. Newfoundland and Labrador has the highest rate, about 712 new cases per 100,000 people a year. Nunavut has the lowest.</p>
       </div></div>
       <div class="step" data-step="4" class:is-active={stepIndex === 4}><div class="card card--rate">
         <p class="kicker">04 / 06 · Cancer rate vs warming</p>
@@ -163,13 +163,13 @@
       </div></div>
       <div class="step" data-step="5" class:is-active={stepIndex === 5}><div class="card card--rate">
         <p class="kicker">05 / 06 · Cancer rate vs temperature</p>
-        <p class="figure">Older, not warmer</p>
-        <p>The highest rates are all in the East, which has some of Canada’s oldest populations. The territories have the youngest. Older populations have higher cancer rates, whatever the weather.</p>
+        <p class="figure">Age matters too</p>
+        <p>The highest rates are all in the East, which has some of Canada’s oldest populations. The territories have the youngest. Older populations tend to have higher cancer rates, which may help explain the pattern.</p>
       </div></div>
       <div class="step" data-step="6" class:is-active={stepIndex === 6}><div class="card card--warming">
         <p class="kicker">06 / 06 · The time lag</p>
         <p class="figure">Decades behind</p>
-        <p>Cancer usually takes decades to develop, so today’s rates reflect exposures from years and decades ago. If this decade’s heavier smoke and hotter summers raise cancer risk, it would show up in future rates, not in these. The places warming fastest today are the ones to watch{pick ? `, and ${province} has warmed ${signed(pick.warming)} °C` : ""}.</p>
+        <p>Many cancers take years or decades to develop, so today’s rates can reflect past exposures. If this decade’s heavier smoke and hotter summers raise cancer risk, their effects may only show up in future rates. The places warming fastest today are the ones to watch{pick ? `, and ${province} has warmed ${signed(pick.warming)} °C` : ""}.</p>
       </div></div>
     </div>
   </div>

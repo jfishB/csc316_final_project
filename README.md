@@ -2,6 +2,15 @@
 
 Everything you need to build a Svelte project, powered by [`sv`](https://github.com/sveltejs/cli).
 
+## Libraries used
+
+- [D3.js](https://d3js.org/) (v7): data loading (CSV/JSON), scales, axes, map projections and the charts
+- [Svelte](https://svelte.dev/) (v5): UI components, plus its built-in `svelte/transition` and `svelte/animate` helpers for animations
+- [SvelteKit](https://svelte.dev/docs/kit) (v3) with [`@sveltejs/adapter-static`](https://svelte.dev/docs/kit/adapter-static): app framework and static site build for GitHub Pages
+- [Vite](https://vite.dev/) (v8): dev server and bundler
+
+Fonts: [Public Sans](https://public-sans.digital.gov/) and [Source Serif 4](https://github.com/adobe-fonts/source-serif), embedded in `src/lib/fonts.css`.
+
 ## Creating a project
 
 If you're seeing this, you've probably already done this step. Congrats!

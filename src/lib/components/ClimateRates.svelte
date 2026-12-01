@@ -1,8 +1,8 @@
 <script>
   import { flip } from "svelte/animate";
   import { fade } from "svelte/transition";
-  import { siteBars, siteRate, fmt1, fmtInt } from "#lib/data.js";
-  import { reducedMotion } from "#lib/scrolly.js";
+  import { siteBars, siteRate, fmt1, fmtInt } from "$lib/data.js";
+  import { reducedMotion } from "$lib/scrolly.js";
   import ProvincePicker from "./ProvincePicker.svelte";
   import Tooltip from "./Tooltip.svelte";
   import Viz from "./Viz.svelte";
@@ -33,16 +33,16 @@
 </script>
 
 <section class="chapter" id="your-rates">
-  <div class="chapter-head"><span class="chapter-num">3</span><h2>Now check the cancers climate is linked to</h2></div>
-  <p>Two cancers are tied to the climate-linked exposures: lung cancer (wildfire smoke and air pollution) and melanoma (sun and UV). Here are their rates in the same province, as new cases per 100,000 people a year.</p>
+  <div class="chapter-head"><span class="chapter-num">3</span><h2>Which cancers are linked to these exposures?</h2></div>
+  <p>We focus on two cancers linked to these exposures: lung cancer (wildfire smoke and air pollution) and melanoma (sun and UV). Here are their rates in your selected province, measured in new cases per 100,000 people a year.</p>
 
   <figure class="wide">
     <ProvincePicker id="prov-b" label="Province or territory" bind:value={province} />
 
     {#if data && lung && melanoma}
       <p class="risk-summary" aria-live="polite">
-        In <strong>{province}</strong>, lung cancer is <strong class="climate-text">{compare(lung)}</strong> the Canadian rate
-        ({fmtInt(lung.row.rate_per_100k)} vs {fmtInt(lung.ca.rate_per_100k)}), and melanoma is <strong class="climate-text">{compare(melanoma)}</strong> it
+        In <strong>{province}</strong>, the lung cancer rate is <strong class="climate-text">{compare(lung)}</strong> the Canadian rate
+        ({fmtInt(lung.row.rate_per_100k)} vs {fmtInt(lung.ca.rate_per_100k)}), and the melanoma rate is <strong class="climate-text">{compare(melanoma)}</strong> the national rate
         ({fmt1(melanoma.row.rate_per_100k)} vs {fmt1(melanoma.ca.rate_per_100k)}).
       </p>
 
@@ -79,17 +79,17 @@
     {/if}
   </figure>
 
-  <p><strong>Melanoma follows the heat.</strong> Its rates are highest in Prince Edward Island and Nova Scotia, the two warmest provinces, and lowest in the cold North (where there are very few cases). That fits the link between warm weather, time in the sun and skin cancer, but it is a pattern, not proof: skin type, age and habits like tanning matter too.</p>
-  <p><strong>Lung cancer doesn’t follow the smoke, yet.</strong> It is highest in Quebec and Atlantic Canada, where more people smoke, and lower in the Prairies and the North, which had the worst smoke in 2023. That is expected. Lung cancer takes decades to develop, so today’s rates mostly reflect past smoking. The Canadian wildfire study found about 5% more lung cancer near fires: smaller than smoking’s effect, but the exposure behind it is growing as large fire seasons become more likely.</p>
+  <p><strong>Melanoma rates are higher in warmer regions.</strong> Its rates are highest in Prince Edward Island and Nova Scotia, the two warmest provinces, and lowest in the cold North (where there are very few cases). That fits with the idea that warmer weather may mean more time in the sun, but it is a pattern, not proof: skin type, age and habits like tanning matter too.</p>
+  <p><strong>Lung cancer rates don’t follow the pattern of recent smoke exposure.</strong> They are highest in Quebec and Atlantic Canada, where more people smoke, and lower in the Prairies and the North, which had the highest fine particle levels in 2023. That isn’t surprising. Lung cancer can take decades to develop, so past smoking still matters. The Canadian wildfire study found about a 5% higher rate of lung cancer near fires: smaller than smoking’s effect, but smoke exposure is a growing concern as large fire seasons become more likely.</p>
 
   <p>Want to see it for someone like you? Pick your sex and age group below. The body shows where cancer is most often diagnosed in that group.</p>
   <figure class="wide">
     <Viz src="viz/body.html" fit
       title="Interactive: cancer rates by body part for a chosen province, sex and age group, shown on a body figure over the province’s warming stripes" />
-    <figcaption>Rates are new cases per 100,000 people in the chosen group, averaged over the last five years of data. Hover or tab to a body part for details. Drag the year slider under the map to see how warm or cold each year was.</figcaption>
+    <figcaption>Rates are annual new cases per 100,000 people in the chosen group, averaged over the last five years of data. Hover over a body part or use the Tab key for details. Drag the year slider under the map to see how warm or cold each year was.</figcaption>
   </figure>
   <p class="pull">Age shapes where cancer shows up. Climate is changing what we are exposed to along the way.</p>
-  <p class="bridge">That leaves a puzzle. Smoke and heat are rising, but lung cancer is lowest where the smoke was worst. If climate matters, why don’t the rates show it? <a href="#bigger-picture">Part 4 zooms out to find out →</a></p>
+  <p class="bridge">That leaves a puzzle. Smoke and heat are rising, but some of the lowest lung cancer rates are in regions with the worst smoke in 2023. If climate matters, why don’t the rates show it? <a href="#bigger-picture">Part 4 zooms out to find out →</a></p>
 </section>
 
 <Tooltip {tip} />

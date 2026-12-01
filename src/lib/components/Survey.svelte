@@ -21,7 +21,7 @@
 
   <figure class="survey survey-wide">
     <p class="survey-title">What {N} students wanted to know</p>
-    <p class="survey-sub">Share of students who picked each question (they could pick more than one), and where this story answers it.
+    <p class="survey-sub">Share of students who picked each question (they could pick more than one) and where we explore it.
       <span class="sv-key"><i class="sv-sw climate"></i>About climate</span></p>
     <ol class="sv-list">
       {#each QUESTIONS as d}
@@ -39,6 +39,6 @@
     <figcaption>Survey of {N} students, November 2026.</figcaption>
   </figure>
 
-  <p>The top interest was <strong>{top.key.toLowerCase()}</strong>: {Math.round((top.n / N) * 100)}% of students asked about it. But {climateQs} of the {QUESTIONS.length} questions were about <strong class="climate-text">climate</strong>: whether it moves with cancer, whether the fastest-warming provinces are changing most, and how their own province compares. So that is the thread we follow.</p>
-  <p>This story doesn’t try to prove that climate causes cancer. It follows the risks that climate is changing, in four steps: which cancer risks are climate-linked, how exposed your province is to them, the cancers they are linked to, and the bigger picture.</p>
+  <p>The top question was about <strong>cancer in younger people</strong>: {Math.round((top.n / N) * 100)}% of students asked about it. But {climateQs} of the {QUESTIONS.length} questions were about <strong class="climate-text">climate</strong>: whether warming and cancer rates rise together, whether cancer rates are changing most in the fastest-warming provinces, and how their own province compares. So that is the thread we follow.</p>
+  <p>This story doesn’t try to prove that climate causes cancer. It explores how climate can affect cancer-related risks, in four steps: which cancer risks are climate-linked, how exposed your province is to them, the cancers they are linked to, and the bigger picture.</p>
 </section>

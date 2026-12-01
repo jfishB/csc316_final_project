@@ -142,7 +142,7 @@
         </div>
       </div>
 
-      <figcaption>Air pollution: annual average fine particle levels (PM2.5) by air-quality region. Provinces in the same region share a value (ECCC). Warming: 1996–2025 average vs 1950–1979 (World Bank, ERA5). Wildfires: hectares burned in 2023 (CIFFC); Nunavut has no data.</figcaption>
+      <figcaption>Air pollution: annual average fine particle levels (PM2.5) by air-quality region. Provinces in the same region share a value (ECCC). Warming: 1996–2025 average vs 1950–1979 (World Bank, ERA5). Wildfires: hectares burned in 2023 (National Forestry Database); Nunavut has no data.</figcaption>
     {:else}
       <p class="loading">Loading data…</p>
     {/if}

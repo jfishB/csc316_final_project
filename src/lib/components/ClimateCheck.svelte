@@ -1,10 +1,10 @@
 <script>
   import * as d3 from "d3";
-  import { REGIONS, PM_REGION, PM_OF, BURNED, warmingByRegion, smokeRatio, fmt1, signed, fmtHa } from "$lib/data.js";
+  import { REGIONS, PM_OF, warmingByRegion, smokeRatio, fmt1, signed, fmtHa } from "$lib/data.js";
   import ProvincePicker from "./ProvincePicker.svelte";
   import Tooltip from "./Tooltip.svelte";
 
-  let { data, province = $bindable() } = $props();
+  let { data, pmRegion, burned, province = $bindable() } = $props();
 
   // Short names so two ranked charts fit side by side
   const NAME = { "Newfoundland and Labrador": "Nfld. & Lab.", "Prince Edward Island": "P.E.I.", "Nova Scotia": "Nova Scotia",
@@ -16,14 +16,14 @@
   const warming = $derived(data ? warmingByRegion(data.py) : null);
 
   // Panel 1: smoke, usual (2009–2022 average) vs 2023, one row per air-quality region
-  const smoke = Object.entries(PM_REGION).filter(([k]) => k !== "Canada")
+  const smoke = $derived(Object.entries(pmRegion).filter(([k]) => k !== "Canada")
     .map(([name, v]) => ({ name, usual: d3.mean(v.base), y2023: v.y2023 }))
     .map(d => ({ ...d, ratio: d.y2023 / d.usual }))
-    .sort((a, b) => b.ratio - a.ratio);
-  const smokeCanada = { name: "Canada", usual: d3.mean(PM_REGION.Canada.base), y2023: PM_REGION.Canada.y2023 };
-  const smokeMax = d3.max(smoke, d => Math.max(d.usual, d.y2023)) * 1.06;
+    .sort((a, b) => b.ratio - a.ratio));
+  const smokeCanada = $derived({ name: "Canada", usual: d3.mean(pmRegion.Canada.base), y2023: pmRegion.Canada.y2023 });
+  const smokeMax = $derived(d3.max(smoke, d => Math.max(d.usual, d.y2023)) * 1.06);
   const myRegion = $derived(PM_OF[province]);
-  const ratio = $derived(smokeRatio(province));
+  const ratio = $derived(smokeRatio(pmRegion, province));
   const smokeRank = $derived(smoke.findIndex(d => d.name === myRegion) + 1);
 
   // Panel 2: warming, ranked
@@ -32,10 +32,10 @@
   const warmRank = $derived(warmRows.findIndex(d => d.name === province) + 1);
 
   // Panel 3: forest burned, ranked (Nunavut has no data and goes last)
-  const fireRows = REGIONS.map(name => ({ name, v: BURNED[name] })).sort((a, b) => (b.v ?? -1) - (a.v ?? -1));
-  const fireMax = d3.max(fireRows, d => d.v) * 1.05;
-  const fireCount = fireRows.filter(d => d.v != null).length;
-  const fireRank = $derived(BURNED[province] == null ? null : fireRows.findIndex(d => d.name === province) + 1);
+  const fireRows = $derived(REGIONS.map(name => ({ name, v: burned[name] })).sort((a, b) => (b.v ?? -1) - (a.v ?? -1)));
+  const fireMax = $derived(d3.max(fireRows, d => d.v) * 1.05);
+  const fireCount = $derived(fireRows.filter(d => d.v != null).length);
+  const fireRank = $derived(burned[province] == null ? null : fireRows.findIndex(d => d.name === province) + 1);
 
   const smokePhrase = $derived(
     ratio >= 1.5 ? `${fmt1(ratio)} times its usual level`
@@ -123,7 +123,7 @@
         <!-- Panel 3: forest burned, ranked -->
         <div class="ex-panel">
           <p class="ex-kicker">3 · Wildfires</p>
-          <p class="ex-num">{BURNED[province] == null ? "No data" : fmtHa(BURNED[province])}</p>
+          <p class="ex-num">{burned[province] == null ? "No data" : fmtHa(burned[province])}</p>
           <p class="ex-sub">burned by wildfires in 2023, Canada’s record fire season{#if fireRank} · {ordinal(fireRank)} of {fireCount}{/if}</p>
           <div class="rk-rows" role="list" aria-label="Hectares burned in 2023 by province and territory, ranked">
             {#each fireRows as d (d.name)}

@@ -15,7 +15,11 @@ export default defineConfig(({ command, isPreview }) => ({
 			// Static output for GitHub Pages. 404.html serves as the SPA fallback for unknown routes.
 			adapter: adapter({
 				fallback: '404.html'
+
 			}),
+			alias: {
+				'$lib': 'src/lib' 
+			},
 
 			paths: {
 				// '' in dev; in builds, BASE_PATH is set by CI to '/<repo-name>'.

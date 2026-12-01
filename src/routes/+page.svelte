@@ -40,7 +40,9 @@
 	{/if}
 	<Survey />
 	<RiskReveal />
-	<ClimateCheck {data} bind:province />
+	{#if data}
+		<ClimateCheck {data} pmRegion={data.pmRegion} burned={data.burned} bind:province />
+	{/if}
 	<ClimateRates {data} bind:province />
 	<BiggerPicture {data} {province} />
 	<Message {data} {province} />

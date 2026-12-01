@@ -5,7 +5,7 @@
   let { data, province } = $props();
 
   const warming = $derived(data ? warmingByRegion(data.py) : null);
-  const ratio = $derived(smokeRatio(province));
+  const ratio = $derived(smokeRatio(data?.pmRegion, province));
   const bars = $derived(data ? siteBars(data.profile, province) : []);
   const lung = $derived(bars.find(b => b.site === "lung"));
   const melanoma = $derived(bars.find(b => b.site === "melanoma"));
